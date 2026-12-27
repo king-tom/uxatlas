@@ -1,23 +1,23 @@
 {
  "meta": {
   "titel": "UX Atlas",
-  "beschreibung": "Wie heißt das, und wofür setzt man es ein? 1 463 Begriffe aus UX, UI und Motion Design, auf Deutsch erklärt und fast alle mit Quelle.",
+  "beschreibung": "Wie heißt das, und wofür setzt man es ein? 1 531 Begriffe aus UX, UI und Motion Design, auf Deutsch erklärt und fast alle mit Quelle.",
   "datenstand": "27.12.2026",
   "sprache": "de-AT",
   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen.",
   "adresse": "https://uxatlas.org/",
   "adressregel": "https://uxatlas.org/begriff/{id}/",
-  "anzahl": 1463,
+  "anzahl": 1531,
   "umfang": {
-   "ausführlich": 211,
-   "kurz": 1252
+   "ausführlich": 219,
+   "kurz": 1312
   },
   "pruefstand": {
-   "geprüft": 191,
-   "ungeprüft": 1272
+   "geprüft": 192,
+   "ungeprüft": 1339
   },
-  "hinweis": "Allgemeine Informationen, keine Rechtsberatung. Bei Gesetzen und Normen gilt der Originaltext. Eine KI hat die Texte entworfen, erst einen Teil hat ein Mensch geprüft. pruefstand = \"geprüft\" heißt: Der Betreiber hat den Eintrag freigegeben. Eine Fachprüfung ist das nicht. „ASSUMPTION“ in eckigen Klammern markiert Annahmen ohne Quelle, „TBD“ offene Punkte. belegt = false heißt: Für die Definition wurde noch keine Quelle gelesen. quellen[].ok = false heißt: Diese Seite wurde nicht gelesen.",
-  "erzeugt": "2026-12-27T16:52:41.274Z"
+  "hinweis": "Die Texte sind mit KI entstanden und werden nach und nach durchgesehen. pruefstand = \"geprüft\": vom Betreiber durchgesehen. belegt = false: Für die Definition fehlt noch eine gelesene Quelle. quellen[].ok = false: Seite nicht gelesen. „ASSUMPTION“ und „TBD“ in eckigen Klammern: eigene Einordnung und offene Stelle. Bei Gesetzen und Normen gilt der Originaltext; keine Rechtsberatung.",
+  "erzeugt": "2026-12-27T20:05:43.371Z"
  },
  "raeume": [
   {
@@ -145,7 +145,7 @@
      "nummer": 9
     }
    ],
-   "anzahl": 226
+   "anzahl": 227
   },
   {
    "typ": "ablauf",
@@ -170,7 +170,7 @@
      "nummer": 5
     }
    ],
-   "anzahl": 63
+   "anzahl": 68
   },
   {
    "typ": "prinzip",
@@ -243,7 +243,7 @@
      "nummer": 16
     }
    ],
-   "anzahl": 444
+   "anzahl": 445
   },
   {
    "typ": "methode",
@@ -286,25 +286,29 @@
    "typ": "regelwerk",
    "nummer": "VII",
    "name": "Regelwerk",
-   "def": "Standards und Normen, vor allem zur Barrierefreiheit: die WCAG mit ihren Kriterien, Hilfsmittel wie Screen Reader, zugängliche Inhalte und ISO-Normen. Gesetze kommen dazu, wenn eine Fachperson die Texte geprüft hat.",
+   "def": "Gesetze, Standards und Normen für digitale Produkte, vor allem zur Barrierefreiheit.",
    "gruppen": [
     {
      "name": "Barrierefreiheit",
      "nummer": 1
     },
     {
+     "name": "Recht",
+     "nummer": 2
+    },
+    {
      "name": "Normen",
      "nummer": 3
     }
    ],
-   "anzahl": 88
+   "anzahl": 149
   }
  ],
  "themen": [
   {
    "id": "bezahlen",
    "name": "Bezahlen und Konto",
-   "text": "Konto, Kauf und Abo, von der Registrierung über Anmeldung und Zahlung bis zur Löschung des Kontos, mit den Prinzipien und Fehlmustern, die dort greifen.",
+   "text": "Konto, Kauf und Abo, von der Registrierung über Anmeldung und Zahlung bis zu Kündigung und Löschung, mit den Regeln und Fehlmustern, die dort greifen.",
    "eintraege": [
     "registrierung",
     "checkout",
@@ -314,9 +318,13 @@
     "hick-law",
     "funnel",
     "confirmshaming",
+    "dsa-art-25",
     "login",
     "passwort-zuruecksetzen",
     "roach-motel",
+    "bgb-312k",
+    "widerrufsfunktion",
+    "kuendigung",
     "zwei-faktor-authentifizierung",
     "logout-session-timeout",
     "account-loeschung",
@@ -396,14 +404,21 @@
   },
   {
    "id": "vertrauen",
-   "name": "Vertrauen und Zugänglichkeit",
-   "text": "Barrierefreiheit, Einwilligung und Datenschutz in der Gestaltung. Dazu kommen die Fehlmuster.",
+   "name": "Vertrauen, Recht und Zugänglichkeit",
+   "text": "Wo Gestaltung auf Vorschriften trifft: Barrierefreiheit, Einwilligung und Datenschutz. Dazu kommen die Fehlmuster.",
    "eintraege": [
     "confirmshaming",
     "intentional-friction",
+    "dsa-art-25",
+    "bfsg",
     "wcag-2-5-8",
     "dark-patterns",
     "roach-motel",
+    "bgb-312k",
+    "widerrufsfunktion",
+    "tdddg-25",
+    "bafg",
+    "en-301-549",
     "wcag-2-2",
     "wcag-1-4-3",
     "wcag-2-4-7",
@@ -861,6 +876,30 @@
    "ok": true
   },
   {
+   "schluessel": "dsaEur",
+   "titel": "Verordnung (EU) 2022/2065 (DSA), deutsche Fassung, EUR-Lex: Art. 19, Art. 25, Erwägungsgrund 67",
+   "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32022R2065",
+   "ok": true
+  },
+  {
+   "schluessel": "bfsg1",
+   "titel": "BFSG § 1",
+   "adresse": "https://www.gesetze-im-internet.de/bfsg/__1.html",
+   "ok": true
+  },
+  {
+   "schluessel": "bfsg3",
+   "titel": "BFSG § 3",
+   "adresse": "https://www.gesetze-im-internet.de/bfsg/__3.html",
+   "ok": true
+  },
+  {
+   "schluessel": "bfsgv",
+   "titel": "Verordnung zum BFSG (BFSGV)",
+   "adresse": "https://www.gesetze-im-internet.de/bfsgv/BJNR092800022.html",
+   "ok": true
+  },
+  {
    "schluessel": "nngTabs",
    "titel": "NN/g: Tabs, Used Right (2024, aktualisiert)",
    "adresse": "https://www.nngroup.com/articles/tabs-used-right/",
@@ -1295,6 +1334,96 @@
    "abruf": "20.12.2026"
   },
   {
+   "schluessel": "etsi411",
+   "titel": "ETSI EN 301 549 V4.1.1 (2026-09), PDF, Foreword",
+   "adresse": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "en301549v3",
+   "titel": "ETSI EN 301 549 V3.2.1 (2021-03), PDF",
+   "adresse": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf",
+   "ok": true,
+   "abruf": "27.12.2026"
+  },
+  {
+   "schluessel": "oj20211339",
+   "titel": "Durchführungsbeschluss (EU) 2021/1339 (EUR-Lex)",
+   "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32021D1339",
+   "ok": true,
+   "abruf": "27.12.2026"
+  },
+  {
+   "schluessel": "etsiDir",
+   "titel": "ETSI: Verzeichnis der Fassungen von EN 301 549",
+   "adresse": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "bafgMin",
+   "titel": "Sozialministerium: Barrierefreiheitsgesetz (BaFG)",
+   "adresse": "https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "bgb356a",
+   "titel": "BGB § 356a Elektronische Widerrufsfunktion bei Fernabsatzverträgen, gesetze-im-internet.de (Seite ohne Fassungsdatum)",
+   "adresse": "https://www.gesetze-im-internet.de/bgb/__356a.html",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "risFagg20",
+   "titel": "RIS: FAGG, § 20 Abs. 5 (Inkrafttreten § 13a; Verbraucherrechts-Änderungsgesetz 2026, BGBl. I Nr. 59/2026)",
+   "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=20",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "risFagg1",
+   "titel": "RIS: FAGG, § 1 Anwendungsbereich (Abs. 2 Ausnahmen)",
+   "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=1",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "risFagg18",
+   "titel": "RIS: FAGG, § 18 (Ausnahmen vom Rücktrittsrecht)",
+   "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=18",
+   "ok": true,
+   "abruf": "27.12.2026"
+  },
+  {
+   "schluessel": "bgb312g",
+   "titel": "BGB § 312g Widerrufsrecht, gesetze-im-internet.de (Seite ohne Fassungsdatum)",
+   "adresse": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "tdddg25",
+   "titel": "TDDDG § 25, gesetze-im-internet.de",
+   "adresse": "https://www.gesetze-im-internet.de/ttdsg/__25.html",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "tkg165",
+   "titel": "RIS: TKG 2021 § 165",
+   "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=165",
+   "ok": true,
+   "abruf": "20.12.2026"
+  },
+  {
+   "schluessel": "risBafg",
+   "titel": "RIS: Barrierefreiheitsgesetz (BaFG), geltende Fassung",
+   "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012316",
+   "ok": true
+  },
+  {
    "schluessel": "appleDragDrop",
    "titel": "Apple Human Interface Guidelines: Drag and drop (Best practices, Providing feedback)",
    "adresse": "https://developer.apple.com/design/human-interface-guidelines/drag-and-drop",
@@ -1615,20 +1744,6 @@
    "adresse": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf",
    "ok": true,
    "abruf": "21.12.2026"
-  },
-  {
-   "schluessel": "tdddg25",
-   "titel": "TDDDG § 25, gesetze-im-internet.de",
-   "adresse": "https://www.gesetze-im-internet.de/ttdsg/__25.html",
-   "ok": true,
-   "abruf": "20.12.2026"
-  },
-  {
-   "schluessel": "tkg165",
-   "titel": "RIS: TKG 2021 § 165",
-   "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=165",
-   "ok": true,
-   "abruf": "20.12.2026"
   },
   {
    "schluessel": "owaspMfa",
@@ -2000,6 +2115,20 @@
    "adresse": "https://www.deceptive.design/types/visual-interference",
    "ok": true,
    "abruf": "21.12.2026"
+  },
+  {
+   "schluessel": "risKschg",
+   "titel": "RIS: Konsumentenschutzgesetz (KSchG), geltende Fassung, § 15 Verträge über wiederkehrende Leistungen",
+   "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002462",
+   "ok": true,
+   "abruf": "22.12.2026"
+  },
+  {
+   "schluessel": "risFagg",
+   "titel": "RIS: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), geltende Fassung, § 13a Rücktrittsfunktion (ganzer Text gelesen am 22.12.2026)",
+   "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847",
+   "ok": true,
+   "abruf": "22.12.2026"
   },
   {
    "schluessel": "appleAccountDeletion",
@@ -4110,6 +4239,11 @@
      "text": "Oberbegriff"
     },
     {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Regel zur Gestaltung von Oberflächen"
+    },
+    {
      "id": "intentional-friction",
      "art": "prinzip",
      "text": "Gegenstück: Reibung zum Schutz"
@@ -4589,6 +4723,11 @@
      "id": "human-in-the-loop",
      "art": "muster",
      "text": "Anwendung: Mensch bestätigt vor dem Handeln"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Grenze: Regelwerk"
     }
    ],
    "quellen": [
@@ -5272,6 +5411,11 @@
      "id": "gesetz-der-naehe",
      "art": "prinzip",
      "text": "Spannung: Nähe vs. Abstand"
+    },
+    {
+     "id": "bfsg",
+     "art": "regelwerk",
+     "text": "Rahmen: Gesetz"
     }
    ],
    "quellen": [
@@ -5284,6 +5428,153 @@
    ],
    "pruefstand": "geprüft",
    "geprueft": "21.12.2026",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "dsa-art-25",
+   "url": "https://uxatlas.org/begriff/dsa-art-25/",
+   "termCode": "VII·2·1",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "ausführlich",
+   "name": "DSA Art. 25",
+   "deutsch": "Gestaltung von Online-Schnittstellen",
+   "alias": [
+    "Digital Services Act",
+    "Dark-Patterns-Verbot",
+    "Verordnung (EU) 2022/2065"
+   ],
+   "suchwoerter": [
+    "Manipulation",
+    "Täuschung"
+   ],
+   "definition": "EU-Vorschrift, nach der Online-Plattformen ihre Oberflächen nicht so gestalten dürfen, dass sie Nutzer:innen täuschen, manipulieren oder in ihrer freien Entscheidung maßgeblich behindern. Sie gilt nicht für Kleinst- und Kleinunternehmen und nicht für Praktiken, die unter die UGP-Richtlinie oder die DSGVO fallen.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Anbieter von Online-Plattformen im Sinne des DSA. Der ganze Abschnitt mit Art. 25 gilt nach Art. 19 Abs. 1 nicht für Kleinst- und Kleinunternehmen im Sinne der Empfehlung 2003/361/EG. Die Ausnahme wirkt nach Verlust dieses Status noch 12 Monate. Für sehr große Online-Plattformen gilt sie nicht (Art. 19 Abs. 1 und 2)."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "Art. 25 Abs. 1 (Wortlaut): „Anbieter von Online-Plattformen dürfen ihre Online-Schnittstellen nicht so konzipieren, organisieren oder betreiben, dass Nutzer getäuscht, manipuliert oder anderweitig in ihrer Fähigkeit, freie und informierte Entscheidungen zu treffen, maßgeblich beeinträchtigt oder behindert werden.“ (VO (EU) 2022/2065). Abs. 2: Das Verbot gilt nicht für Praktiken, die unter die Richtlinie 2005/29/EG oder die Verordnung (EU) 2016/679 fallen. Abs. 3: Die Kommission kann Leitlinien herausgeben, insbesondere zu stärkerer Hervorhebung bestimmter Optionen, wiederholten Aufforderungen zur Auswahl und einem schwereren Kündigungs- als Anmeldeverfahren."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Gleichwertige Optionen, neutrale Texte. Erwägungsgrund 67 nennt Auswahlmöglichkeiten, die nicht neutral dargestellt werden, etwa durch stärkere visuelle Hervorhebung. Confirmshaming nennt das Gesetz nicht. Abs. 2 nimmt Praktiken aus, die schon unter die Richtlinie 2005/29/EG (unlautere Geschäftspraktiken) oder die DSGVO fallen. Keine Rechtsberatung."
+    },
+    {
+     "titel": "Stand",
+     "text": "Verordnung (EU) 2022/2065, deutsche Fassung bei EUR-Lex, abgeglichen am 27.12.2026. Keine Rechtsberatung."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "confirmshaming",
+     "art": "muster",
+     "text": "Betrifft Muster"
+    },
+    {
+     "id": "intentional-friction",
+     "art": "prinzip",
+     "text": "Grenze für Reibung"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "dsaEur",
+     "titel": "Verordnung (EU) 2022/2065 (DSA), deutsche Fassung, EUR-Lex: Art. 19, Art. 25, Erwägungsgrund 67",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32022R2065",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "bfsg",
+   "url": "https://uxatlas.org/begriff/bfsg/",
+   "termCode": "VII·2·6",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "ausführlich",
+   "name": "BFSG",
+   "deutsch": "Barrierefreiheitsstärkungsgesetz",
+   "alias": [
+    "Barrierefreiheitsgesetz",
+    "EAA Deutschland",
+    "European Accessibility Act Deutschland"
+   ],
+   "suchwoerter": [
+    "Barrierefreiheit",
+    "Barrierefrei"
+   ],
+   "definition": "Deutsches Gesetz zur Barrierefreiheit bestimmter Produkte und Dienstleistungen.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Deutschland. Nach § 1 Abs. 3 gilt das Gesetz für Dienstleistungen, die nach dem 28. Juni 2025 für Verbraucher erbracht werden, darunter Dienstleistungen im elektronischen Geschäftsverkehr (Online-Shops), Bankdienstleistungen für Verbraucher, Telekommunikationsdienste, E-Books und bestimmte Elemente von Personenbeförderungsdiensten (Webseiten, Apps, E-Tickets). Nach § 3 Abs. 3 gilt die Pflicht nicht für Kleinstunternehmen, die Dienstleistungen anbieten. Österreich: BaFG ist ein eigenes Gesetz (siehe dort)."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "§ 3 Abs. 1: Produkte und Dienstleistungen im Anwendungsbereich müssen barrierefrei sein. Sie sind es, wenn Menschen mit Behinderungen sie in der allgemein üblichen Weise, ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe auffindbar, zugänglich und nutzbar sind. Die konkreten Anforderungen regelt die Verordnung zum Gesetz (BFSGV), entsprechend Anhang I der Richtlinie (EU) 2019/882."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Nach der BFSGV müssen Websites und mobile Apps, über die eine Dienstleistung erbracht wird, wahrnehmbar, bedienbar, verständlich und robust sein (§ 12 Nr. 3); dabei ist der Stand der Technik zu beachten (§ 3). Im Online-Handel gilt das auch für Identifizierung, Authentifizierung, Sicherheits- und Zahlungsfunktionen (§ 19). WCAG-Kriterien nennen Gesetz und Verordnung nicht. Keine Rechtsberatung."
+    },
+    {
+     "titel": "Stand",
+     "text": "gesetze-im-internet.de, BFSG §§ 1 und 3, BFSGV §§ 3, 12 und 19, abgeglichen am 27.12.2026."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "wcag-2-5-8",
+     "art": "regelwerk",
+     "text": "Verwandtes Kriterium"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "bfsg1",
+     "titel": "BFSG § 1",
+     "adresse": "https://www.gesetze-im-internet.de/bfsg/__1.html",
+     "ok": true
+    },
+    {
+     "schluessel": "bfsg3",
+     "titel": "BFSG § 3",
+     "adresse": "https://www.gesetze-im-internet.de/bfsg/__3.html",
+     "ok": true
+    },
+    {
+     "schluessel": "bfsgv",
+     "titel": "Verordnung zum BFSG (BFSGV)",
+     "adresse": "https://www.gesetze-im-internet.de/bfsgv/BJNR092800022.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
    "annahmen": 0,
    "stand": "27.12.2026",
    "sprache": "de-AT",
@@ -6273,7 +6564,7 @@
     },
     {
      "titel": "Lösung",
-     "text": "Kündigen so leicht machen wie Abschließen: gleicher Kanal, sichtbarer Einstieg, wenige Schritte."
+     "text": "Kündigen so leicht machen wie Abschließen: gleicher Kanal, sichtbarer Einstieg, wenige Schritte. In Deutschland schreibt § 312k BGB dafür eine Kündigungsschaltfläche vor (siehe § 312k BGB). Der Widerruf eines online geschlossenen Vertrags ist davon getrennt: Dafür verlangen § 13a FAGG (Österreich, seit 01.10.2026) und § 356a BGB (Deutschland, seit 19.06.2026) eine Funktion „Vertrag widerrufen“ (RIS, BGBl.; abgerufen am 20.12.2026)."
     },
     {
      "titel": "Wann verwenden",
@@ -6281,11 +6572,11 @@
     },
     {
      "titel": "Wann nicht",
-     "text": "In jedem Abo- oder Mitgliedschaftsablauf. Ein Rückhalteangebot darf die Kündigung nicht ersetzen [ASSUMPTION: Wertung, keine Rechtsaussage]."
+     "text": "In jedem Abo- oder Mitgliedschaftsablauf. Ein Rückhalteangebot darf die Kündigung nicht ersetzen [ASSUMPTION: Wertung, keine Rechtsaussage]. § 312k BGB ist deutsches Recht; die österreichischen Gesetze KSchG, FAGG und ECG schreiben keine Kündigungsschaltfläche vor."
     },
     {
      "titel": "Bausteine",
-     "text": "CTA Button, Textlink, Bestätigungsseite; Gegenbild: Kündigungsschaltfläche."
+     "text": "CTA Button, Textlink, Bestätigungsseite; Gegenbild: Kündigungsschaltfläche (siehe § 312k BGB)."
     }
    ],
    "plattform": {
@@ -6295,6 +6586,11 @@
    },
    "verweise": [
     {
+     "id": "bgb-312k",
+     "art": "regelwerk",
+     "text": "Regel (Deutschland)"
+    },
+    {
      "id": "dark-patterns",
      "art": "prinzip",
      "text": "Oberbegriff"
@@ -6303,6 +6599,11 @@
      "id": "confirmshaming",
      "art": "muster",
      "text": "Verwandtes Fehlmuster"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Regel (EU)"
     }
    ],
    "quellen": [
@@ -6489,7 +6790,7 @@
     },
     {
      "titel": "Bausteine",
-     "text": "Vorschlagsanzeige, Schaltflächen zum Bestätigen, Bearbeiten und Ablehnen, Rückgängig, Hinweis auf Unsicherheit [ASSUMPTION: Zusammenstellung]."
+     "text": "Vorschlagsanzeige, Schaltflächen zum Bestätigen, Bearbeiten und Ablehnen, Rückgängig, Hinweis auf Unsicherheit [ASSUMPTION: Zusammenstellung]. Für Hochrisiko-KI-Systeme verlangt Art. 14 der KI-Verordnung wirksame menschliche Aufsicht; anwendbar ab 2. Dezember 2027 (Anhang III) bzw. 2. August 2028 (Anhang I). Art. 14 gilt nicht für andere KI-Funktionen; bei ausschließlich automatisierten Entscheidungen kann aber Art. 22 DSGVO das Eingreifen einer Person verlangen."
     }
    ],
    "plattform": {
@@ -7238,7 +7539,7 @@
     },
     {
      "titel": "Anwendung im Design",
-     "text": "Als Prüfliste: Sind die Optionen gleichwertig, ist Ablehnen so leicht wie Zustimmen, sind Kosten früh sichtbar?"
+     "text": "Als Prüfliste: Sind die Optionen gleichwertig, ist Ablehnen so leicht wie Zustimmen, sind Kosten früh sichtbar? In der EU dürfen Online-Plattformen Nutzer:innen durch ihre Gestaltung nicht täuschen oder manipulieren (DSA Art. 25; Kleinst- und Kleinunternehmen sind ausgenommen)."
     },
     {
      "titel": "Gegenfall und Grenzen",
@@ -7265,6 +7566,11 @@
      "id": "intentional-friction",
      "art": "prinzip",
      "text": "Gegenstück: Reibung zum Schutz"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Regel"
     },
     {
      "id": "permission-priming",
@@ -8151,6 +8457,16 @@
      "text": "Einzelkriterium"
     },
     {
+     "id": "en-301-549",
+     "art": "regelwerk",
+     "text": "Norm, die darauf verweist"
+    },
+    {
+     "id": "bfsg",
+     "art": "regelwerk",
+     "text": "Gesetz, das darauf aufbaut"
+    },
+    {
      "id": "wcag-1-4-1",
      "art": "regelwerk",
      "text": "Einzelkriterium"
@@ -8446,6 +8762,497 @@
    ],
    "pruefstand": "geprüft",
    "geprueft": "21.12.2026",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "en-301-549",
+   "url": "https://uxatlas.org/begriff/en-301-549/",
+   "termCode": "VII·1·7",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Barrierefreiheit",
+   "untergruppe": "Gesetze und Nachweise",
+   "umfang": "ausführlich",
+   "name": "EN 301 549",
+   "deutsch": "Europäische Norm zur Barrierefreiheit von IKT",
+   "alias": [
+    "EN 301549",
+    "ETSI EN 301 549",
+    "Harmonisierte Norm Barrierefreiheit",
+    "Barrierefreiheitsnorm",
+    "IKT-Barrierefreiheit",
+    "Norm für Webbarrierefreiheit"
+   ],
+   "suchwoerter": [
+    "Konformitätsvermutung"
+   ],
+   "definition": "Die europäische Norm für die Barrierefreiheit von Informations- und Kommunikationstechnik; sie stützt die Barrierefreiheitsgesetze. Im EU-Amtsblatt für die Web-Richtlinie genannt ist Version 3.2.1; die neuere ETSI-Fassung ist 4.1.1.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Europäische Norm für IKT-Produkte und -Dienstleistungen. Laut Sozialministerium ist sie eine zentrale Norm im Zusammenhang mit dem österreichischen BaFG; wer harmonisierten Normen entspricht, deren Fundstellen im Amtsblatt der EU stehen, bei dem wird insoweit Konformität vermutet (§ 5 Abs. 1 BaFG)."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "Version 4.1.1 (ETSI-Verzeichnis: 02.09.2026, Kopfzeile „V4.1.1 (2026-09)“) gleicht die Abschnitte 9 bis 11 an WCAG 2.2 an (Foreword). Nach Abschnitt 9.0 entspricht die Konformität mit WCAG 2.2 Stufe AA allen Anforderungen der Abschnitte 9.1 bis 9.4 samt Konformitätsanforderungen in 9.6. Sie wurde im Auftrag der Kommission zur Richtlinie (EU) 2019/882 erstellt (Foreword)."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Erst wenn die Norm im Amtsblatt der EU zitiert ist, begründet sie laut Foreword die Vermutung der Konformität mit den wesentlichen Anforderungen der Richtlinie. Im Amtsblatt genannt ist für die Web-Richtlinie (EU) 2016/2102 die Version 3.2.1 (Durchführungsbeschluss (EU) 2021/1339); eine Nennung der Version 4.1.1 wurde bis 27.12.2026 nicht gefunden."
+    },
+    {
+     "titel": "Stand",
+     "text": "ETSI EN 301 549 V4.1.1 (2026-09), abgerufen am 20.12.2026; davor 04.01.00_20 (12.11.2025) und 04.01.00_30 (24.06.2026). Im Amtsblatt genannt: V3.2.1 (Web-Richtlinie). Keine Rechtsberatung."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "wcag-2-2",
+     "art": "regelwerk",
+     "text": "Verweist auf"
+    },
+    {
+     "id": "bfsg",
+     "art": "regelwerk",
+     "text": "Gesetz (Deutschland)"
+    },
+    {
+     "id": "bafg",
+     "art": "regelwerk",
+     "text": "Gesetz (Österreich)"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "etsi411",
+     "titel": "ETSI EN 301 549 V4.1.1 (2026-09), PDF, Foreword",
+     "adresse": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "en301549v3",
+     "titel": "ETSI EN 301 549 V3.2.1 (2021-03), PDF",
+     "adresse": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf",
+     "ok": true,
+     "abruf": "27.12.2026"
+    },
+    {
+     "schluessel": "oj20211339",
+     "titel": "Durchführungsbeschluss (EU) 2021/1339 (EUR-Lex)",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32021D1339",
+     "ok": true,
+     "abruf": "27.12.2026"
+    },
+    {
+     "schluessel": "etsiDir",
+     "titel": "ETSI: Verzeichnis der Fassungen von EN 301 549",
+     "adresse": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "bafgMin",
+     "titel": "Sozialministerium: Barrierefreiheitsgesetz (BaFG)",
+     "adresse": "https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "bgb-312k",
+   "url": "https://uxatlas.org/begriff/bgb-312k/",
+   "termCode": "VII·2·2",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "ausführlich",
+   "name": "§ 312k BGB",
+   "deutsch": "Kündigungsbutton bei Verbraucherverträgen (Deutschland)",
+   "alias": [
+    "Kündigungsbutton",
+    "Kündigungsschaltfläche",
+    "Kündigung im Internet"
+   ],
+   "suchwoerter": [
+    "Verträge hier kündigen",
+    "Abo kündigen Pflicht",
+    "Bestätigungsseite Kündigung",
+    "Dauerschuldverhältnis kündigen"
+   ],
+   "definition": "Deutsche Vorschrift zur Kündigungsschaltfläche: Wer Verbraucher:innen auf einer Website entgeltliche Dauerschuldverhältnisse abschließen lässt, muss sie dort auch per Schaltfläche kündigen lassen. Ausgenommen sind Finanzdienstleistungen und Verträge, die strenger als in Textform gekündigt werden müssen.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Deutschland. Gilt, wenn Verbraucher über eine Website einen entgeltlichen Vertrag über ein Dauerschuldverhältnis abschließen können. Ausgenommen sind Verträge, für die das Gesetz eine strengere Form als Textform verlangt, sowie Finanzdienstleistungen."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "Eine gut lesbare Schaltfläche „Verträge hier kündigen“ (oder eindeutig gleichwertig) führt direkt zu einer Bestätigungsseite. Dort werden Art der Kündigung, Identifizierung, Vertrag, gewünschter Zeitpunkt und eine Adresse für die elektronische Bestätigung abgefragt; eine zweite Schaltfläche „jetzt kündigen“ sendet die Erklärung. Der Anbieter bestätigt sofort auf elektronischem Weg in Textform den Inhalt, Datum und Uhrzeit des Zugangs und das Vertragsende."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Beide Schaltflächen wörtlich oder gleichwertig beschriften und dauerhaft leicht erreichbar machen. Fehlen sie, kann der Verbraucher laut Gesetz jederzeit ohne Frist kündigen."
+    },
+    {
+     "titel": "Stand",
+     "text": "gesetze-im-internet.de, geltende Fassung, abgeglichen am 27.12.2026. Die österreichischen Gesetze KSchG, FAGG und ECG schreiben keine Kündigungsschaltfläche vor. Keine Rechtsberatung."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "roach-motel",
+     "art": "muster",
+     "text": "Betrifft Fehlmuster"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Ergänzende Regel (EU)"
+    },
+    {
+     "id": "dark-patterns",
+     "art": "prinzip",
+     "text": "Oberbegriff"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "bgb312k",
+     "titel": "BGB § 312k, gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__312k.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "widerrufsfunktion",
+   "url": "https://uxatlas.org/begriff/widerrufsfunktion/",
+   "termCode": "VII·2·4",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "ausführlich",
+   "name": "Widerrufsfunktion",
+   "deutsch": "Elektronische Widerrufsfunktion bei Online-Verträgen (Deutschland, Österreich)",
+   "alias": [
+    "Widerrufsbutton",
+    "Widerrufsschaltfläche",
+    "Vertrag widerrufen",
+    "Rücktrittsfunktion",
+    "Online-Widerruf",
+    "§ 356a BGB",
+    "§ 13a FAGG"
+   ],
+   "suchwoerter": [
+    "Widerruf Online-Shop Pflicht",
+    "Widerruf bestätigen",
+    "Widerruf per Knopfdruck",
+    "Rücktritt online",
+    "Eingangsbestätigung Widerruf",
+    "19. Juni 2026",
+    "1. Oktober 2026"
+   ],
+   "definition": "Funktion „Vertrag widerrufen“, mit der Verbraucher:innen einen online geschlossenen Fernabsatzvertrag widerrufen können. Unternehmen müssen sie bereitstellen, solange ein Widerrufsrecht läuft: in Deutschland seit 19. Juni 2026, in Österreich für Verträge, die ab 1. Oktober 2026 geschlossen werden.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Deutschland (§ 356a BGB, in Kraft seit 19.06.2026) und Österreich (§ 13a FAGG, in Kraft seit 01.10.2026, für Verträge nach dem 30.09.2026). Beide gelten für Fernabsatzverträge mit Verbrauchern, die über eine Online-Benutzeroberfläche geschlossen werden. Die Funktion betrifft den Widerruf innerhalb der Widerrufsfrist, nicht die Kündigung eines Dauervertrags (dafür siehe § 312k BGB). Kein Widerrufsrecht und damit keine Widerrufsfrist gibt es zum Beispiel bei nach Kundenvorgaben angefertigten Waren, schnell verderblichen Waren, nach der Lieferung entsiegelten Hygieneartikeln sowie Beherbergung, Mietwagen und Freizeitleistungen mit festem Termin (§ 312g Abs. 2 BGB; § 18 FAGG). Manche Verträge erfasst das FAGG gar nicht, etwa über Glücksspiele, Immobilien oder Pauschalreisen (§ 1 Abs. 2 FAGG)."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "Die Funktion trägt die gut lesbare Beschriftung „Vertrag widerrufen“ oder eine gleichbedeutende, eindeutige Formulierung. Sie steht während der gesamten Widerrufsfrist durchgehend bereit, hervorgehoben und leicht zugänglich. Verbraucher geben darüber ihren Namen an oder bestätigen ihn, dazu Angaben zum Vertrag oder Teilvertrag und das elektronische Kommunikationsmittel für die Eingangsbestätigung. Danach folgt eine zweite Funktion, gut lesbar beschriftet mit „Widerruf bestätigen“ oder einer gleichbedeutenden, eindeutigen Formulierung, die die Erklärung absendet. Der Unternehmer bestätigt den Eingang unverzüglich auf einem dauerhaften Datenträger, mindestens mit Inhalt der Erklärung sowie Datum und Uhrzeit des Eingangs. Wer die Erklärung vor Ablauf der Frist über die Funktion absendet, hat die Frist gewahrt (§ 356a BGB; § 13a FAGG)."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Zwei Schritte mit festen Beschriftungen planen: erst „Vertrag widerrufen“ mit den Angaben, dann „Widerruf bestätigen“. Die erste Funktion nicht in Menüs oder Konto-Unterseiten verstecken, sie muss hervorgehoben und leicht erreichbar sein. Die Eingangsbestätigung mit Datum und Uhrzeit gehört zum Ablauf, nicht nur ins Kleingedruckte."
+    },
+    {
+     "titel": "Stand",
+     "text": "gesetze-im-internet.de, BGBl. 2026 I Nr. 28 und RIS, abgeglichen am 27.12.2026. Die Ausnahmen sind nur in Beispielen genannt. Keine Rechtsberatung."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "bgb-312k",
+     "art": "regelwerk",
+     "text": "Abgrenzung: Kündigung statt Widerruf"
+    },
+    {
+     "id": "roach-motel",
+     "art": "muster",
+     "text": "Verwandtes Fehlmuster: Ausstieg erschwert"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Ergänzende Regel (EU)"
+    },
+    {
+     "id": "checkout",
+     "art": "ablauf",
+     "text": "Betrifft Ablauf: Bestellabschluss"
+    },
+    {
+     "id": "cta-button",
+     "art": "baustein",
+     "text": "Betrifft Baustein: Beschriftung und Hervorhebung"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "bgb356a",
+     "titel": "BGB § 356a Elektronische Widerrufsfunktion bei Fernabsatzverträgen, gesetze-im-internet.de (Seite ohne Fassungsdatum)",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__356a.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "bgbl356a",
+     "titel": "BGBl. 2026 I Nr. 28: Gesetz zur Änderung des Verbrauchervertrags- und des Versicherungsvertragsrechts (§ 356a BGB, Art. 1 Nr. 8; Inkrafttreten 19.06.2026)",
+     "adresse": "https://www.recht.bund.de/bgbl/1/2026/28/regelungstext.pdf?__blob=publicationFile&v=1",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "risFagg13a",
+     "titel": "RIS: FAGG, § 13a Rücktrittsfunktion (Fassung vom 20.12.2026; Inkrafttreten § 20 Abs. 5, BGBl. I Nr. 59/2026)",
+     "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "risFagg20",
+     "titel": "RIS: FAGG, § 20 Abs. 5 (Inkrafttreten § 13a; Verbraucherrechts-Änderungsgesetz 2026, BGBl. I Nr. 59/2026)",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=20",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "risFagg1",
+     "titel": "RIS: FAGG, § 1 Anwendungsbereich (Abs. 2 Ausnahmen)",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=1",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "risFagg18",
+     "titel": "RIS: FAGG, § 18 (Ausnahmen vom Rücktrittsrecht)",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=18",
+     "ok": true,
+     "abruf": "27.12.2026"
+    },
+    {
+     "schluessel": "bgb312g",
+     "titel": "BGB § 312g Widerrufsrecht, gesetze-im-internet.de (Seite ohne Fassungsdatum)",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__312g.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "tdddg-25",
+   "url": "https://uxatlas.org/begriff/tdddg-25/",
+   "termCode": "VII·2·3",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "ausführlich",
+   "name": "§ 25 TDDDG",
+   "deutsch": "Einwilligung beim Zugriff auf Endgeräte (Cookies, Deutschland)",
+   "alias": [
+    "Cookie-Einwilligung",
+    "TTDSG § 25",
+    "TDDDG"
+   ],
+   "suchwoerter": [
+    "Cookie-Banner Pflicht",
+    "Endeinrichtung",
+    "Tracking Einwilligung",
+    "Consent Banner Recht",
+    "ePrivacy"
+   ],
+   "definition": "Deutsche Vorschrift, nach der das Speichern von Informationen auf dem Endgerät und der Zugriff darauf, etwa mit Cookies, eine Einwilligung brauchen. Ausgenommen ist, was für die Übertragung einer Nachricht oder für einen ausdrücklich gewünschten digitalen Dienst unbedingt erforderlich ist.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Deutschland: Speichern von Informationen in der Endeinrichtung von Endnutzern und Zugriff auf dort gespeicherte Informationen (etwa Cookies). Österreich: siehe § 165 Abs. 3 TKG 2021 unten."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "Absatz 1: nur zulässig, wenn der Endnutzer auf der Grundlage klarer und umfassender Informationen eingewilligt hat; Information und Einwilligung folgen der DSGVO. Absatz 2: keine Einwilligung nötig, wenn der alleinige Zweck die Übertragung einer Nachricht über ein öffentliches Netz ist oder der Zugriff unbedingt erforderlich ist, damit der Anbieter einen ausdrücklich gewünschten digitalen Dienst bereitstellen kann."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Für nicht notwendige Zugriffe ist eine echte Auswahl nötig; wie Ablehnen und Zustimmen zu gestalten sind, beschreibt die Praxis der Aufsichtsbehörden (siehe Cookie Consent Banner). Österreich: § 165 Abs. 3 TKG 2021 verpflichtet Betreiber öffentlicher Kommunikationsdienste und Anbieter von Diensten der Informationsgesellschaft, Nutzer:innen zu informieren (welche Daten, Rechtsgrundlage, Zwecke, Speicherdauer); Daten dürfen nur ermittelt werden, wenn die Einwilligung aktiv und auf Grundlage klarer und umfassender Informationen erteilt wurde. Ausnahmen: Übertragung einer Nachricht oder unbedingte Erforderlichkeit für einen ausdrücklich gewünschten Dienst (RIS, § 165 Abs. 3)."
+    },
+    {
+     "titel": "Stand",
+     "text": "TDDDG (früher TTDSG); gesetze-im-internet.de (geltende Fassung, abgeglichen am 27.12.2026) und RIS (Fassung vom 20.12.2026). Keine Rechtsberatung."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Verwandte Regel"
+    },
+    {
+     "id": "dark-patterns",
+     "art": "prinzip",
+     "text": "Berührt: Gestaltung der Einwilligung"
+    },
+    {
+     "id": "dialog",
+     "art": "baustein",
+     "text": "Baustein: Einwilligungsbanner"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "tdddg25",
+     "titel": "TDDDG § 25, gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/ttdsg/__25.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "tkg165",
+     "titel": "RIS: TKG 2021 § 165",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=165",
+     "ok": true,
+     "abruf": "20.12.2026"
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "bafg",
+   "url": "https://uxatlas.org/begriff/bafg/",
+   "termCode": "VII·2·5",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "ausführlich",
+   "name": "BaFG (Österreich)",
+   "deutsch": "Barrierefreiheitsgesetz (Österreich)",
+   "alias": [
+    "Barrierefreiheitsgesetz Österreich",
+    "BaFG",
+    "European Accessibility Act Österreich",
+    "EAA Österreich"
+   ],
+   "suchwoerter": [
+    "Barrierefreiheit Online-Shop",
+    "Webshop Pflicht",
+    "28. Juni 2025"
+   ],
+   "definition": "Das österreichische Gesetz über Barrierefreiheitsanforderungen für bestimmte Produkte und Dienstleistungen, darunter Online-Shops.",
+   "abschnitte": [
+    {
+     "titel": "Geltungsbereich",
+     "text": "Österreich; gilt seit 28.06.2025. Laut Sozialministerium erfasst es unter anderem Online-Shops (E-Commerce), Online-Banking für Verbraucher, Messenger, Websites der Personenbeförderung und E-Books. Kleinstunternehmen mit Dienstleistungen (unter zehn Beschäftigte, Umsatz oder Bilanzsumme bis 2 Mio. €) sind ganz ausgenommen; private Verkäufe sind nicht erfasst."
+    },
+    {
+     "titel": "Kernaussage",
+     "text": "Ziel ist laut § 1, durch verpflichtende Barrierefreiheitsanforderungen für bestimmte Produkte und Dienstleistungen zur Harmonisierung des Binnenmarkts beizutragen. Nach § 2 Abs. 2 Z 6 gilt das Gesetz für Dienstleistungen im elektronischen Geschäftsverkehr, die nach dem 28.06.2025 für Verbraucher erbracht werden. Für Dienstleistungen gelten die Anforderungen in Anlage 1, 3. und 4. Abschnitt (§ 4 Abs. 3). Bei Dienstleistungen und Produkten, die harmonisierten Normen entsprechen, deren Fundstellen im Amtsblatt der EU veröffentlicht wurden, wird die Konformität vermutet (§ 5 Abs. 1). Kundgemacht als BGBl. I Nr. 76/2023; in Kraft seit 28.06.2025 (RIS, Inkrafttreten)."
+    },
+    {
+     "titel": "Was das für die Gestaltung heißt",
+     "text": "Wer unter § 2 fallende Dienstleistungen erbringt, etwa einen Online-Shop, muss die Barrierefreiheitsanforderungen der Anlage 1 erfüllen. Kleinstunternehmen mit Dienstleistungen sind davon ausgenommen (§ 6); Grenzen gelten auch bei grundlegender Veränderung der Dienstleistung oder unverhältnismäßiger Belastung (§§ 17, 18). WCAG-Kriterien nennt das Gesetz nicht. Verwaltungsstrafen reichen bis 80.000 €, für Kleinstunternehmen sowie kleine und mittlere Unternehmen bis 50.000 € (§ 36 Abs. 1); Marktüberwachung: Sozialministeriumservice, Landesstelle Oberösterreich (Sozialministerium)."
+    },
+    {
+     "titel": "Stand",
+     "text": "RIS, abgeglichen am 27.12.2026, und Seite des Sozialministeriums. Keine Rechtsberatung."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "bfsg",
+     "art": "regelwerk",
+     "text": "Entsprechung in Deutschland"
+    },
+    {
+     "id": "en-301-549",
+     "art": "regelwerk",
+     "text": "Zentrale Norm"
+    },
+    {
+     "id": "wcag-2-2",
+     "art": "regelwerk",
+     "text": "Technische Grundlage"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "risBafg",
+     "titel": "RIS: Barrierefreiheitsgesetz (BaFG), geltende Fassung",
+     "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012316",
+     "ok": true
+    },
+    {
+     "schluessel": "bafgMin",
+     "titel": "Sozialministerium: Barrierefreiheitsgesetz (BaFG)",
+     "adresse": "https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    }
+   ],
+   "pruefstand": "ungeprüft",
    "annahmen": 0,
    "stand": "27.12.2026",
    "sprache": "de-AT",
@@ -12216,11 +13023,19 @@
    "abschnitte": [
     {
      "titel": "Problem",
-     "text": "Manche Banner bieten nur „Akzeptieren“ und eine Schaltfläche für weitere Optionen an, aber ohne Möglichkeit zum Ablehnen (EDPB)."
+     "text": "Für Cookies, die eine Einwilligung brauchen, darf ohne Einwilligung nichts gesetzt werden; sie muss durch eine aktive Handlung erfolgen (EDPB). Manche Banner bieten nur „Akzeptieren“ und eine Schaltfläche für weitere Optionen an, aber ohne Möglichkeit zum Ablehnen (EDPB)."
+    },
+    {
+     "titel": "Lösung",
+     "text": "Klar sagen, worum es im Banner geht, welchen Zweck die Einwilligung hat und wie man zustimmt (EDPB). Das Banner soll nicht den Eindruck erwecken, man müsse zustimmen, um den Inhalt zu sehen; eine Möglichkeit ist, ohne Cookies weiterzulesen (EDPB). Eine Ablehnen-Möglichkeit gehört auf jede Ebene, die eine Zustimmen-Schaltfläche hat; die große Mehrheit der Aufsichtsbehörden sieht sonst keine gültige Einwilligung (EDPB). Vorangehakte Kästchen ergeben keine gültige Einwilligung (EDPB)."
     },
     {
      "titel": "Wann verwenden",
-     "text": "Wenn Informationen auf dem Gerät gespeichert oder ausgelesen werden, für die eine Einwilligung nötig ist."
+     "text": "Wenn Informationen auf dem Gerät gespeichert oder ausgelesen werden, für die eine Einwilligung nötig ist; Recht dazu siehe § 25 TDDDG und, für Österreich, § 165 TKG 2021."
+    },
+    {
+     "titel": "Wann nicht",
+     "text": "Wird nur gespeichert oder ausgelesen, was unbedingt nötig ist, braucht es dafür keine Einwilligung und damit kein Einwilligungsbanner. Ablehnen nur als Link im Fließtext oder außerhalb des Banners ohne ausreichende optische Hervorhebung ergibt laut Taskforce keine gültige Einwilligung (EDPB). Ist der Kontrast zwischen Text und Schaltfläche so gering, dass der Text für praktisch alle unlesbar ist, kann das laut Taskforce offensichtlich irreführend sein (EDPB). Einen allgemeinen Farb- oder Kontraststandard für Cookie-Banner kann man laut Taskforce nicht vorschreiben; es bleibt eine Einzelfallprüfung (EDPB)."
     },
     {
      "titel": "Bausteine",
@@ -12238,6 +13053,16 @@
     "app": false
    },
    "verweise": [
+    {
+     "id": "tdddg-25",
+     "art": "regelwerk",
+     "text": "Regel (Deutschland)"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Abgrenzung: Art. 25 Abs. 2 DSA"
+    },
     {
      "id": "dark-patterns",
      "art": "prinzip",
@@ -13085,7 +13910,7 @@
     },
     {
      "titel": "Wann nicht",
-     "text": "Bei Einwilligungen, Zusatzkäufen und Spenden. deceptive.design nennt als verwandte Regeln unter anderem die DSGVO, Artikel 5 bis 7; ob sie im Einzelfall greifen, ist eine Rechtsfrage."
+     "text": "Bei Einwilligungen, Zusatzkäufen und Spenden. Für Cookies sagt der EDPB-Bericht, vorangehakte Kästchen ergäben keine gültige Einwilligung (EDPB). deceptive.design nennt als verwandte Regeln unter anderem die DSGVO, Artikel 5 bis 7; ob sie im Einzelfall greifen, ist eine Rechtsfrage."
     },
     {
      "titel": "Bausteine",
@@ -13207,7 +14032,7 @@
     },
     {
      "titel": "Wann nicht",
-     "text": "Überall, wo Frist oder Vorrat nicht tatsächlich begrenzt sind. Eine echte, überprüfbare Frist ist kein Fehlmuster [ASSUMPTION: Abgrenzung des Teams]."
+     "text": "Überall, wo Frist oder Vorrat nicht tatsächlich begrenzt sind. Eine echte, überprüfbare Frist ist kein Fehlmuster [ASSUMPTION: Abgrenzung des Teams]. deceptive.design verweist auf rechtliche Regeln mehrerer Länder; in Deutschland nennt das UWG im Anhang (Nr. 7) die unwahre Angabe, ein Angebot sei nur sehr begrenzte Zeit verfügbar, wenn sie zu einer sofortigen Entscheidung ohne Zeit zum Informieren drängen soll. In Österreich steht dieselbe Regel im UWG, Anhang Z 7."
     },
     {
      "titel": "Bausteine",
@@ -13423,6 +14248,10 @@
     {
      "titel": "Problem",
      "text": "Hindernisse und Umwege beim Erledigen oder Nachlesen können laut deceptive.design dem Anbieter nützen. Wer erschöpft oder verärgert ist, gibt eher auf oder lässt sich leichter zu anderem überreden. Beispiel laut Seite: Facebook machte es leicht, datenschutzfeindlichen Einstellungen zuzustimmen, und schwer, sie abzulehnen: Zustimmen ging mit einem Klick, Ablehnen verlangte eine unklare Schaltfläche und einen nach links gestellten Schalter, und Nutzer:innen konnten nicht sicher sein, ihre Privatsphäre geschützt zu haben (Norwegischer Verbraucherrat, 2018). Der EDPB nennt die Kategorie „Obstructing“: Nutzer:innen werden beim Informieren oder Verwalten ihrer Daten behindert oder blockiert, indem die Handlung schwer oder unmöglich gemacht wird. Ein Fall dort heißt „Longer than necessary“: Die datenschützende Option verlangt mehr Schritte als die datenintensive, etwa eine Nachfrage „Sind Sie sicher?“ nur bei „Überspringen“ (EDPB, Leitlinien 03/2022, Zusammenfassung und Rn. 49; bezogen auf Datenschutz in sozialen Netzwerken)."
+    },
+    {
+     "titel": "Lösung",
+     "text": "Die datenschützende Option darf nicht mehr Schritte brauchen als die datenintensive (EDPB, Rn. 49). Für Cookie-Banner hält die große Mehrheit der Aufsichtsbehörden eine Ablehnen-Möglichkeit auf jeder Ebene mit Zustimmen-Schaltfläche für nötig (EDPB-Taskforce, siehe Cookie Consent Banner)."
     },
     {
      "titel": "Wann verwenden",
@@ -14375,7 +15204,7 @@
     },
     {
      "titel": "Lösung",
-     "text": "Kündigen sollte mindestens so leicht sein wie die Anmeldung, im selben Medium, ohne neue Angebote oder Verzögerungen (FTC, S. 14 f.). Die Seite von deceptive.design nennt selbst keine Abhilfe, nur Durchsetzungsfälle (deceptive.design)."
+     "text": "Die FTC beschreibt für den US-Markt (ROSCA): alle wesentlichen Bedingungen klar und auffällig nennen, bevor Zahlungsdaten abgefragt werden, vor der Abbuchung eine ausdrückliche informierte Zustimmung einholen und einfache Wege zum Beenden anbieten (FTC, S. 11). Kündigen sollte mindestens so leicht sein wie die Anmeldung, im selben Medium, ohne neue Angebote, die unangemessen verzögern (FTC, S. 14 f.). Die Seite von deceptive.design nennt selbst keine Abhilfe, nur Durchsetzungsfälle (deceptive.design)."
     },
     {
      "titel": "Wann verwenden",
@@ -14476,7 +15305,7 @@
     },
     {
      "titel": "Lösung",
-     "text": "Die Seite „Sneaking“ von deceptive.design, Kapitel 14 von Brignulls Buch und der FTC-Bericht nennen keine Abhilfe für dieses Muster. Naheliegend ist, Zusatzposten nur nach ausdrücklicher Handlung der Nutzer:innen hinzuzufügen und jede Änderung der Summe im Warenkorb sichtbar zu zeigen [ASSUMPTION: Vorschlag des Teams]."
+     "text": "Die Seite „Sneaking“ von deceptive.design, Kapitel 14 von Brignulls Buch und der FTC-Bericht nennen keine Abhilfe für dieses Muster. Naheliegend ist, Zusatzposten nur nach ausdrücklicher Handlung der Nutzer:innen hinzuzufügen und jede Änderung der Summe im Warenkorb sichtbar zu zeigen [ASSUMPTION: Vorschlag des Teams]. In der EU braucht jede Zahlung neben der Hauptleistung die ausdrückliche Zustimmung; eine Voreinstellung genügt nicht (Art. 22 Verbraucherrechte-Richtlinie, § 6c KSchG, § 312a Abs. 3 BGB)."
     },
     {
      "titel": "Wann verwenden",
@@ -14670,7 +15499,7 @@
    "abschnitte": [
     {
      "titel": "Problem",
-     "text": "Ein Angebot lockt, ist aber nicht ernst gemeint: Der Anbieter will es gar nicht verkaufen, sondern auf etwas anderes umlenken, meist zu einem höheren Preis. So beschreibt die US-Regel 16 CFR § 238.0 „bait advertising“. Brignull (Buch, Kapitel 14): Der Name steht dort als Synonym für Hidden costs („drip pricing“), also eine Preiserhöhung, die die Nutzer:innen im Kaufablauf nicht erwarten. Wikipedia: Ein Produkt oder eine Leistung wird gratis oder stark verbilligt beworben, ist aber nicht oder nur in kleiner Menge zu haben. Eine dritte Lesart (die Handlung führt zu etwas völlig anderem als erwartet) stammt aus dem Bestand; Kapitel 14 von Brignulls Buch und der FTC-Bericht führen sie nicht unter diesem Namen [TBD]. Beispiel der FTC für diese Lesart, ohne den Namen: In einem Kinderspiel wird der Knopf zum Weiterkommen plötzlich zum „Kaufen“-Knopf (FTC, S. 10; Aussage einer Workshop-Teilnehmerin)."
+     "text": "Ein Angebot lockt, ist aber nicht ernst gemeint: Der Anbieter will es gar nicht verkaufen, sondern auf etwas anderes umlenken, meist zu einem höheren Preis. So beschreibt die US-Regel 16 CFR § 238.0 „bait advertising“. Das deutsche UWG kennt eine engere Regel zu Lockangeboten: Jemand bietet etwas zu einem bestimmten Preis an, will aber etwas anderes verkaufen und weigert sich zum Beispiel, das Beworbene zu zeigen (Anhang, Nr. 6). Den Namen „Bait and Switch“ verwenden die US-Regel (16 CFR § 238.4) und das österreichische UWG (Anhang, Z 6), nicht aber das deutsche UWG. Wo er vorkommt, ist Verschiedenes gemeint. Brignull (Buch, Kapitel 14): Der Name steht dort als Synonym für Hidden costs („drip pricing“), also eine Preiserhöhung, die die Nutzer:innen im Kaufablauf nicht erwarten. Wikipedia: Ein Produkt oder eine Leistung wird gratis oder stark verbilligt beworben, ist aber nicht oder nur in kleiner Menge zu haben. Eine dritte Lesart (die Handlung führt zu etwas völlig anderem als erwartet) stammt aus dem Bestand; Kapitel 14 von Brignulls Buch und der FTC-Bericht führen sie nicht unter diesem Namen [TBD]. Beispiel der FTC für diese Lesart, ohne den Namen: In einem Kinderspiel wird der Knopf zum Weiterkommen plötzlich zum „Kaufen“-Knopf (FTC, S. 10; Aussage einer Workshop-Teilnehmerin)."
     },
     {
      "titel": "Lösung",
@@ -14889,7 +15718,7 @@
    "abschnitte": [
     {
      "titel": "Problem",
-     "text": "deceptive.design: Man klickt auf etwas, das wie Inhalt oder wie ein Bedienelement der Seite aussieht, in Wahrheit aber eine Anzeige ist. Beispiele der Seite: Softpedia (Download-Seite) mit Werbung, deren Download-Schaltfläche der echten gleicht; Domino's (2022) mit getarnter Werbung, die zu Abos für 15 Pfund im Monat führte; Norton (2022) mit einer Anzeige als persönliche Warnung vor einem Datenleck."
+     "text": "deceptive.design: Man klickt auf etwas, das wie Inhalt oder wie ein Bedienelement der Seite aussieht, in Wahrheit aber eine Anzeige ist. Beispiele der Seite: Softpedia (Download-Seite) mit Werbung, deren Download-Schaltfläche der echten gleicht; Domino's (2022) mit getarnter Werbung, die zu Abos für 15 Pfund im Monat führte; Norton (2022) mit einer Anzeige als persönliche Warnung vor einem Datenleck. FTC: Werbung, die wie redaktioneller Inhalt aufgemacht ist, täuscht, wenn sie vorgibt, unabhängig oder unparteiisch zu sein oder nicht vom werbenden Unternehmen zu stammen (FTC, S. 4); Beispiel ist eine Fake-Nachricht, die als CNN-Meldung aussah (FTC, S. 5)."
     },
     {
      "titel": "Lösung",
@@ -14918,6 +15747,11 @@
      "id": "dark-patterns",
      "art": "prinzip",
      "text": "Oberbegriff"
+    },
+    {
+     "id": "dsa-art-25",
+     "art": "regelwerk",
+     "text": "Verwandt: Regel zur Gestaltung von Oberflächen"
     },
     {
      "id": "confirmshaming",
@@ -15060,6 +15894,119 @@
    "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
   },
   {
+   "id": "kuendigung",
+   "url": "https://uxatlas.org/begriff/kuendigung/",
+   "termCode": "IV·1·7",
+   "typ": "ablauf",
+   "raum": "Abläufe",
+   "gruppe": "Einkauf und Abo",
+   "umfang": "ausführlich",
+   "name": "Kündigung",
+   "deutsch": "Kündigung",
+   "alias": [
+    "Abo kündigen",
+    "Vertrag kündigen",
+    "Kündigungsbutton",
+    "Cancel Subscription",
+    "Abmelden vom Abo"
+   ],
+   "suchwoerter": [
+    "Verträge hier kündigen",
+    "jetzt kündigen",
+    "Abo beenden"
+   ],
+   "definition": "Der Weg, auf dem Nutzer:innen einen laufenden Vertrag oder ein Abo online beenden.",
+   "abschnitte": [
+    {
+     "titel": "Ziel",
+     "text": "Kündigen soll so einfach sein wie das Abschließen. Laut der US-Handelsbehörde FTC soll das Kündigen eines Online-Abos mindestens so leicht sein wie der Abschluss und im selben Medium möglich sein, ohne neue Angebote, die unangemessen verzögern (FTC, S. 14 f.)."
+    },
+    {
+     "titel": "Entscheidungen und Fehlerfälle",
+     "text": "Bietet ein Dienst Schaltfläche und Bestätigungsseite nicht wie vorgeschrieben an, können Verbraucher:innen laut § 312k Abs. 6 jederzeit ohne Frist kündigen (Gesetzestext, Deutschland; keine Rechtsberatung). Ohne gewünschten Termin wirkt die Kündigung im Zweifel zum frühestmöglichen Zeitpunkt (Abs. 5). Österreich: § 15 KSchG regelt Verträge über wiederholte Lieferungen beweglicher Sachen (einschließlich Energie) oder Werkleistungen gegen wiederholte Zahlungen, die unbefristet oder für mehr als ein Jahr geschlossen sind: Verbraucher:innen können mit zweimonatiger Frist zum Ablauf des ersten Jahres kündigen, danach zum Ablauf jedes halben Jahres. KSchG und FAGG schreiben keine Kündigungsschaltfläche wie § 312k BGB vor. Das FAGG kennt in § 13a eine „Rücktrittsfunktion“ („Vertrag widerrufen“, „Widerruf bestätigen“) für über eine Online-Benutzeroberfläche geschlossene Fernabsatzverträge; das betrifft den Rücktritt, nicht die Kündigung (RIS). Fehlerfälle, die der Ablauf abfangen sollte: Kündigung ohne Konto, Vertrag nicht eindeutig, Bestätigung kommt nicht an. Als Beispiel für das Gegenteil nennt die FTC eine Kündigung über sechs bis neun Bildschirme mit Angeboten dazwischen (ABCmouse, FTC, S. 12 bis 14); deceptive.design nennt unter „Hard to cancel“ Anruf-Zwang und versteckte Kündigung."
+    },
+    {
+     "titel": "Kennzahlen",
+     "text": "Zeit bis zur Kündigung, Anzahl der Schritte, Abbruch vor der Bestätigung, Anteil der Kündigungen über Support statt Schaltfläche."
+    }
+   ],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [
+    {
+     "id": "widerrufsfunktion",
+     "art": "regelwerk",
+     "text": "Verwandt: Widerruf nach Recht"
+    },
+    {
+     "id": "bgb-312k",
+     "art": "regelwerk",
+     "text": "Recht: Kündigungsbutton"
+    },
+    {
+     "id": "roach-motel",
+     "art": "muster",
+     "text": "Gegenbild: Kündigung erschwert"
+    },
+    {
+     "id": "forced-continuity",
+     "art": "muster",
+     "text": "Gegenbild: Abo ohne klaren Hinweis"
+    },
+    {
+     "id": "intentional-friction",
+     "art": "prinzip",
+     "text": "Verwandt: bewusste Hürde"
+    }
+   ],
+   "quellen": [
+    {
+     "schluessel": "bgb312k",
+     "titel": "BGB § 312k, gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__312k.html",
+     "ok": true,
+     "abruf": "20.12.2026"
+    },
+    {
+     "schluessel": "risKschg",
+     "titel": "RIS: Konsumentenschutzgesetz (KSchG), geltende Fassung, § 15 Verträge über wiederkehrende Leistungen",
+     "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002462",
+     "ok": true,
+     "abruf": "22.12.2026"
+    },
+    {
+     "schluessel": "risFagg",
+     "titel": "RIS: Fern- und Auswärtsgeschäfte-Gesetz (FAGG), geltende Fassung, § 13a Rücktrittsfunktion (ganzer Text gelesen am 22.12.2026)",
+     "adresse": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847",
+     "ok": true,
+     "abruf": "22.12.2026"
+    },
+    {
+     "schluessel": "ftcDarkPatterns",
+     "titel": "US-Handelsbehörde FTC: Bringing Dark Patterns to Light, Staff Report, September 2022 (gelesen: Seiten 1 bis 19)",
+     "adresse": "https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf",
+     "ok": true,
+     "abruf": "27.12.2026"
+    },
+    {
+     "schluessel": "ddHardCancel",
+     "titel": "deceptive.design: Hard to cancel",
+     "adresse": "https://www.deceptive.design/types/hard-to-cancel",
+     "ok": true,
+     "abruf": "21.12.2026"
+    }
+   ],
+   "pruefstand": "geprüft",
+   "geprueft": "22.12.2026",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
    "id": "account-loeschung",
    "url": "https://uxatlas.org/begriff/account-loeschung/",
    "termCode": "IV·1·8",
@@ -15111,6 +16058,11 @@
      "id": "dialog",
      "art": "baustein",
      "text": "Baustein: Bestätigung"
+    },
+    {
+     "id": "kuendigung",
+     "art": "ablauf",
+     "text": "Verwandt: Vertrag beenden"
     },
     {
      "id": "undo",
@@ -35524,6 +36476,42 @@
     {
      "titel": "en.wikipedia.org",
      "adresse": "https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "privacy-by-design",
+   "url": "https://uxatlas.org/begriff/privacy-by-design/",
+   "termCode": "V·8·22",
+   "typ": "prinzip",
+   "raum": "Prinzipien und Konzepte",
+   "gruppe": "Gestaltungsgrundsätze",
+   "umfang": "kurz",
+   "name": "Privacy by Design",
+   "deutsch": "Datenschutz durch Technikgestaltung",
+   "alias": [
+    "Privacy by Default",
+    "Data Protection by Design"
+   ],
+   "suchwoerter": [],
+   "definition": "Die Pflicht nach Art. 25 DSGVO, Datenschutz schon bei Entwurf und Betrieb technisch und organisatorisch einzubauen. Voreinstellungen dürfen nur Daten verarbeiten, die für den Zweck nötig sind.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_25",
      "ok": true
     }
    ],
@@ -56076,6 +57064,49 @@
    "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
   },
   {
+   "id": "abandoned-cart-email",
+   "url": "https://uxatlas.org/begriff/abandoned-cart-email/",
+   "termCode": "III·9·1",
+   "typ": "muster",
+   "raum": "Muster",
+   "gruppe": "Soziales und Bindung",
+   "umfang": "kurz",
+   "name": "Abandoned Cart Email",
+   "deutsch": "Warenkorbabbrecher-E-Mail",
+   "alias": [],
+   "suchwoerter": [],
+   "definition": "Eine E-Mail an Kund:innen, die etwas in den Warenkorb gelegt, aber nicht bestellt haben, um sie zum Kauf zurückzuholen. In Österreich braucht sie in der Regel eine Einwilligung.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=174",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/uwg_2004/__7.html",
+     "ok": true
+    },
+    {
+     "titel": "wko.at",
+     "adresse": "https://www.wko.at/noe/e-commerce/e-commerce-faq-7",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
    "id": "personalised-recommendations",
    "url": "https://uxatlas.org/begriff/personalised-recommendations/",
    "termCode": "III·5·10",
@@ -56899,6 +57930,48 @@
    "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
   },
   {
+   "id": "data-subject-request",
+   "url": "https://uxatlas.org/begriff/data-subject-request/",
+   "termCode": "IV·2·7",
+   "typ": "ablauf",
+   "raum": "Abläufe",
+   "gruppe": "Betrieb und Hilfe",
+   "umfang": "kurz",
+   "name": "Data Subject Request",
+   "deutsch": "Betroffenenanfrage",
+   "alias": [
+    "DSAR"
+   ],
+   "suchwoerter": [
+    "Datenauskunft"
+   ],
+   "definition": "Der Weg, auf dem jemand ein Datenschutzrecht wie Auskunft oder Löschung geltend macht. Er beginnt mit der Anfrage an den Verantwortlichen und endet mit dessen Antwort, in der Regel binnen eines Monats.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_12",
+     "ok": true
+    },
+    {
+     "titel": "dsb.gv.at",
+     "adresse": "https://dsb.gv.at/rechte-pflichten/ihre-rechte-als-betroffene-person",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
    "id": "launch",
    "url": "https://uxatlas.org/begriff/launch/",
    "termCode": "IV·2·8",
@@ -57426,6 +58499,54 @@
     {
      "titel": "nngroup.com",
      "adresse": "https://www.nngroup.com/articles/search-not-enough/",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "retoure-widerruf",
+   "url": "https://uxatlas.org/begriff/retoure-widerruf/",
+   "termCode": "IV·5·25",
+   "typ": "ablauf",
+   "raum": "Abläufe",
+   "gruppe": "Einkauf und Abo",
+   "umfang": "kurz",
+   "name": "Widerruf",
+   "deutsch": "Widerruf",
+   "alias": [
+    "Rücktritt vom Kauf"
+   ],
+   "suchwoerter": [
+    "Retoure und Widerruf",
+    "Retoure / Widerruf"
+   ],
+   "definition": "Der Weg beim Widerruf eines Onlinekaufs (Deutschland), in Österreich Rücktritt genannt. Er beginnt mit der Widerrufs- oder Rücktrittserklärung, meist binnen 14 Tagen nach Erhalt, und endet mit Rücksendung und Rückzahlung.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__355.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__356.html",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=11",
      "ok": true
     }
    ],
@@ -58512,6 +59633,52 @@
    "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
   },
   {
+   "id": "newsletter-signup",
+   "url": "https://uxatlas.org/begriff/newsletter-signup/",
+   "termCode": "IV·4·9",
+   "typ": "ablauf",
+   "raum": "Abläufe",
+   "gruppe": "Konto",
+   "umfang": "kurz",
+   "name": "Newsletter Signup",
+   "deutsch": "Newsletter-Anmeldung",
+   "alias": [],
+   "suchwoerter": [
+    "Unsubscribe",
+    "Abbestellen"
+   ],
+   "definition": "Der Weg in einen E-Mail-Newsletter und wieder hinaus: Man willigt aktiv ein, oft mit Bestätigungslink, und kann sich später ebenso leicht wieder abmelden.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=174",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_7",
+     "ok": true
+    },
+    {
+     "titel": "wko.at",
+     "adresse": "https://www.wko.at/noe/e-commerce/e-commerce-rechtsfrage-16",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
    "id": "notification-opt-in",
    "url": "https://uxatlas.org/begriff/notification-opt-in/",
    "termCode": "IV·4·10",
@@ -58542,6 +59709,51 @@
     {
      "titel": "developer.apple.com",
      "adresse": "https://developer.apple.com/design/human-interface-guidelines/managing-notifications",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "double-opt-in",
+   "url": "https://uxatlas.org/begriff/double-opt-in/",
+   "termCode": "IV·4·6",
+   "typ": "ablauf",
+   "raum": "Abläufe",
+   "gruppe": "Konto",
+   "umfang": "kurz",
+   "name": "Double Opt-in",
+   "deutsch": "Double-Opt-in-Verfahren",
+   "alias": [
+    "DOI"
+   ],
+   "suchwoerter": [],
+   "definition": "Eine zweistufige Anmeldung: Die Einwilligung gilt erst, wenn die Person den Link in einer Bestätigungs-E-Mail anklickt. Damit lässt sich der Missbrauch fremder Adressen verhindern und die Zustimmung belegen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/Dokumente/Dsk/DSBT_20191009_DSB_D130_073_0008_DSB_2019_00/DSBT_20191009_DSB_D130_073_0008_DSB_2019_00.html",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_7",
+     "ok": true
+    },
+    {
+     "titel": "wko.at",
+     "adresse": "https://www.wko.at/noe/e-commerce/e-commerce-rechtsfrage-16",
      "ok": true
     }
    ],
@@ -68042,6 +69254,62 @@
    "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
   },
   {
+   "id": "accessibility-statement",
+   "url": "https://uxatlas.org/begriff/accessibility-statement/",
+   "termCode": "VII·1·29",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Barrierefreiheit",
+   "untergruppe": "Gesetze und Nachweise",
+   "umfang": "kurz",
+   "name": "Accessibility Statement",
+   "deutsch": "Erklärung zur Barrierefreiheit",
+   "alias": [
+    "Barrierefreiheitserklärung"
+   ],
+   "suchwoerter": [],
+   "definition": "Veröffentlichte Erklärung, wie barrierefrei eine Website oder App ist, was noch nicht zugänglich ist und wie man Mängel meldet. In der EU ist sie für öffentliche Stellen vorgeschrieben; Anbieter bestimmter Dienste für Verbraucher:innen, ausgenommen Kleinstunternehmen, müssen nach dem European Accessibility Act ebenfalls erläutern, wie sie die Anforderungen erfüllen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016L2102#art_7",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0882#art_4",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0882#art_13",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010727&Paragraf=4",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bitv_2_0/__7.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
    "id": "accessible-name",
    "url": "https://uxatlas.org/begriff/accessible-name/",
    "termCode": "VII·1·21",
@@ -70670,7 +71938,7 @@
    "typ": "regelwerk",
    "raum": "Regelwerk",
    "gruppe": "Barrierefreiheit",
-   "untergruppe": "Nachweise zur Barrierefreiheit",
+   "untergruppe": "Gesetze und Nachweise",
    "umfang": "kurz",
    "name": "Accessibility Conformance Report",
    "deutsch": "Konformitätsbericht",
@@ -71096,6 +72364,2481 @@
     {
      "titel": "w3.org",
      "adresse": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ai-act",
+   "url": "https://uxatlas.org/begriff/ai-act/",
+   "termCode": "VII·2·44",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Künstliche Intelligenz",
+   "umfang": "kurz",
+   "name": "AI Act",
+   "deutsch": "KI-Verordnung",
+   "alias": [
+    "Verordnung (EU) 2024/1689",
+    "KI-VO"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung für künstliche Intelligenz mit nach Risiko abgestuften Regeln: Manche Praktiken sind verboten, für Hochrisiko-Systeme und bestimmte Transparenzfälle gelten Pflichten. Sie richtet sich vor allem an Anbieter und Betreiber von KI-Systemen und gilt gestaffelt; 2026 wurde sie geändert.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_113",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ai-act-art-14",
+   "url": "https://uxatlas.org/begriff/ai-act-art-14/",
+   "termCode": "VII·2·47",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Künstliche Intelligenz",
+   "umfang": "kurz",
+   "name": "AI Act Art. 14",
+   "deutsch": "Art. 14 KI-Verordnung: Menschliche Aufsicht",
+   "alias": [
+    "Human Oversight",
+    "Menschliche Aufsicht"
+   ],
+   "suchwoerter": [],
+   "definition": "Vorschrift, nach der Hochrisiko-KI-Systeme so zu gestalten sind, auch mit passender Oberfläche, dass Menschen sie wirksam beaufsichtigen können. Dazu gehört, Grenzen zu verstehen, Ausgaben richtig zu deuten, sie zu verwerfen oder zu übersteuern und den Betrieb zu stoppen. Die Vorschrift gilt ab 2. Dezember 2027 für Systeme nach Anhang III und ab 2. August 2028 für jene nach Anhang I.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_14",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ai-act-art-4",
+   "url": "https://uxatlas.org/begriff/ai-act-art-4/",
+   "termCode": "VII·2·45",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Künstliche Intelligenz",
+   "umfang": "kurz",
+   "name": "AI Act Art. 4",
+   "deutsch": "Art. 4 KI-Verordnung: KI-Kompetenz",
+   "alias": [
+    "AI Literacy",
+    "KI-Kompetenz"
+   ],
+   "suchwoerter": [],
+   "definition": "Anbieter und Betreiber von KI-Systemen müssen Maßnahmen ergreifen, die die KI-Kompetenz ihres Personals und anderer in ihrem Auftrag tätiger Personen fördern. Ein bestimmtes Kompetenzniveau müssen sie seit der Änderung 2026 nicht garantieren.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ai-act-art-5",
+   "url": "https://uxatlas.org/begriff/ai-act-art-5/",
+   "termCode": "VII·2·46",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Künstliche Intelligenz",
+   "umfang": "kurz",
+   "name": "AI Act Art. 5",
+   "deutsch": "Art. 5 KI-Verordnung: Verbotene Praktiken",
+   "alias": [
+    "Verbotene KI-Praktiken",
+    "Prohibited AI Practices"
+   ],
+   "suchwoerter": [],
+   "definition": "Vorschrift, die bestimmte KI-Praktiken verbietet, darunter manipulative oder täuschende Techniken und das Ausnutzen von Alter, Behinderung oder sozialer Lage, wenn dadurch erheblicher Schaden entsteht oder wahrscheinlich ist, sowie etwa Social Scoring. Die Verbote gelten seit 2. Februar 2025, zwei 2026 ergänzte zu intimen Deepfakes und Missbrauchsdarstellungen seit 2. Dezember 2026.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_5",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ai-act-art-50",
+   "url": "https://uxatlas.org/begriff/ai-act-art-50/",
+   "termCode": "VII·2·48",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Künstliche Intelligenz",
+   "umfang": "kurz",
+   "name": "AI Act Art. 50",
+   "deutsch": "Art. 50 KI-Verordnung: Transparenz",
+   "alias": [
+    "KI-Transparenzpflicht",
+    "Deepfake-Kennzeichnung",
+    "Chatbot-Hinweis"
+   ],
+   "suchwoerter": [],
+   "definition": "Menschen müssen erfahren, dass sie mit einer KI interagieren, außer das ist offensichtlich; erzeugte Inhalte sind maschinenlesbar zu markieren, Deepfakes und bestimmte Texte von öffentlichem Interesse offenzulegen. Die Pflichten treffen je nach Fall Anbieter oder Betreiber, haben Ausnahmen und gelten seit 2. August 2026.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_50",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ai-act-risk-classes",
+   "url": "https://uxatlas.org/begriff/ai-act-risk-classes/",
+   "termCode": "VII·2·49",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Künstliche Intelligenz",
+   "umfang": "kurz",
+   "name": "AI Act Risk Classes",
+   "deutsch": "Risikoklassen der KI-Verordnung",
+   "alias": [
+    "High-Risk AI",
+    "Hochrisiko-KI",
+    "Risikostufen KI"
+   ],
+   "suchwoerter": [],
+   "definition": "Gängige Einteilung der KI-Verordnung: verbotene Praktiken, Hochrisiko-Systeme mit umfangreichen Pflichten, Fälle mit Transparenzpflichten und übrige Systeme ohne besondere Pflichten dieser Art. Ob ein System hochriskant ist, richtet sich nach Art. 6 und den Anhängen I und III.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_5",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_6",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689#art_50",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "bgstg",
+   "url": "https://uxatlas.org/begriff/bgstg/",
+   "termCode": "VII·2·50",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "kurz",
+   "name": "BGStG",
+   "deutsch": "Bundes-Behindertengleichstellungsgesetz (Österreich)",
+   "alias": [
+    "Behindertengleichstellungsgesetz Österreich",
+    "Diskriminierungsverbot Behinderung"
+   ],
+   "suchwoerter": [],
+   "definition": "Österreichisches Gesetz, das Diskriminierung wegen Behinderung verbietet, in der Bundesverwaltung und beim Zugang zu öffentlich angebotenen Gütern und Dienstleistungen, soweit der Bund zuständig ist. Barrieren können eine mittelbare Diskriminierung sein, auch in Systemen der Informationsverarbeitung, außer ihre Beseitigung wäre rechtswidrig oder unverhältnismäßig.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004228&Paragraf=2",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004228&Paragraf=4",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004228&Paragraf=5",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004228&Paragraf=6",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "bitv-2-0",
+   "url": "https://uxatlas.org/begriff/bitv-2-0/",
+   "termCode": "VII·2·51",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "kurz",
+   "name": "BITV 2.0",
+   "deutsch": "Barrierefreie-Informationstechnik-Verordnung (Deutschland)",
+   "alias": [
+    "BITV",
+    "Barrierefreie IT Verordnung",
+    "Barrierefreie-Informationstechnik-Verordnung"
+   ],
+   "suchwoerter": [],
+   "definition": "Deutsche Verordnung, nach der öffentliche Stellen des Bundes Websites, Apps, elektronische Verwaltungsabläufe und grafische Oberflächen barrierefrei gestalten müssen. Maßstab sind vor allem die harmonisierten Normen; sie regelt auch Erklärung zur Barrierefreiheit und Angaben in Gebärdensprache und Leichter Sprache.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bitv_2_0/__2.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bitv_2_0/__3.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bitv_2_0/__4.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bitv_2_0/__7.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "consumer-rights-directive",
+   "url": "https://uxatlas.org/begriff/consumer-rights-directive/",
+   "termCode": "VII·2·20",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Consumer Rights Directive",
+   "deutsch": "Verbraucherrechte-Richtlinie",
+   "alias": [
+    "Richtlinie 2011/83/EU",
+    "Fernabsatzrichtlinie",
+    "Fernabsatzrecht"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Richtlinie für Verträge zwischen Unternehmen und Verbraucher:innen, besonders im Fernabsatz. Sie regelt unter anderem Informationspflichten, den Bestellbutton, das 14-tägige Widerrufsrecht, die Widerrufsfunktion und die Zustimmung zu Zusatzzahlungen und wird durch nationale Gesetze umgesetzt.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_6",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_8",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_9",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_22",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023L2673",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024L0825",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "copyright-and-licensing",
+   "url": "https://uxatlas.org/begriff/copyright-and-licensing/",
+   "termCode": "VII·2·55",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Impressum, Urheberrecht, Jugendschutz",
+   "umfang": "kurz",
+   "name": "Copyright and Licensing",
+   "deutsch": "Urheberrecht und Lizenzen",
+   "alias": [
+    "Creative Commons",
+    "Schriftlizenz",
+    "CC-Lizenz",
+    "Nutzungsrechte",
+    "UrhG"
+   ],
+   "suchwoerter": [],
+   "definition": "Das Urheberrecht schützt eigene geistige Schöpfungen, etwa Texte, Bilder, Gestaltungen und Computerprogramme; wer sie nutzt, braucht in der Regel ein Recht dazu oder eine gesetzliche Ausnahme. Lizenzen wie Creative Commons räumen Nutzungen vorab unter Bedingungen ein.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=40a",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/urhg/__2.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/urhg/__31.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "data-act",
+   "url": "https://uxatlas.org/begriff/data-act/",
+   "termCode": "VII·2·39",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "kurz",
+   "name": "Data Act",
+   "deutsch": "Datenverordnung",
+   "alias": [
+    "Verordnung (EU) 2023/2854"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung, die vor allem regelt, wer Daten aus vernetzten Produkten und zugehörigen Diensten nutzen darf: Nutzer:innen sollen darauf zugreifen und sie weitergeben können. Sie gilt seit 12. September 2025; die Pflicht, Produkte entsprechend zu gestalten, gilt für solche, die nach dem 12. September 2026 in Verkehr gebracht werden.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R2854#art_3",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R2854#art_50",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "digital-fairness-act",
+   "url": "https://uxatlas.org/begriff/digital-fairness-act/",
+   "termCode": "VII·2·33",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Werbung und faire Gestaltung",
+   "umfang": "kurz",
+   "name": "Digital Fairness Act",
+   "deutsch": "Digital Fairness Act (Vorschlag)",
+   "alias": [
+    "DFA",
+    "Digitale Fairness"
+   ],
+   "suchwoerter": [],
+   "definition": "Vorschlag der EU-Kommission vom 11. November 2026 für strengeres Verbraucherrecht im Netz, unter anderem gegen Dark Patterns, suchtförderndes Design, unfaire Personalisierung und erschwerte Kündigung. Er ist noch kein geltendes Recht.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "commission.europa.eu",
+     "adresse": "https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "digital-markets-act",
+   "url": "https://uxatlas.org/begriff/digital-markets-act/",
+   "termCode": "VII·2·40",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "kurz",
+   "name": "Digital Markets Act",
+   "deutsch": "Gesetz über digitale Märkte",
+   "alias": [
+    "DMA",
+    "Verordnung (EU) 2022/1925",
+    "Torwächter"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung mit Pflichten für große Plattformunternehmen, die als „Torwächter“ benannt sind. Für die Gestaltung wichtig: Nutzer:innen müssen etwa Standardeinstellungen leicht ändern und bei bestimmten Diensten selbst wählen können.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R1925#art_6",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "digital-services-act",
+   "url": "https://uxatlas.org/begriff/digital-services-act/",
+   "termCode": "VII·2·41",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "kurz",
+   "name": "Digital Services Act",
+   "deutsch": "Gesetz über digitale Dienste",
+   "alias": [
+    "DSA"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung mit Pflichten für Vermittlungsdienste wie Hosting und Online-Plattformen, je nach Art und Größe abgestuft. UX betreffen vor allem die Regeln gegen täuschende Oberflächen, für erkennbare Werbung, Empfehlungssysteme, Meldewege und den Schutz Minderjähriger.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_16",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_25",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_26",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_27",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_28",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "eprivacy-directive",
+   "url": "https://uxatlas.org/begriff/eprivacy-directive/",
+   "termCode": "VII·2·10",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "ePrivacy Directive",
+   "deutsch": "ePrivacy-Richtlinie",
+   "alias": [
+    "Cookie-Richtlinie",
+    "Richtlinie 2002/58/EG"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Richtlinie zum Datenschutz in der elektronischen Kommunikation. Sie verlangt eine Einwilligung, bevor Informationen auf dem Endgerät gespeichert oder ausgelesen werden, außer das ist für die Übertragung oder einen ausdrücklich gewünschten Dienst nötig, und regelt Werbenachrichten.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02002L0058-20091219",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "european-accessibility-act",
+   "url": "https://uxatlas.org/begriff/european-accessibility-act/",
+   "termCode": "VII·2·52",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "kurz",
+   "name": "European Accessibility Act",
+   "deutsch": "Europäischer Rechtsakt zur Barrierefreiheit",
+   "alias": [
+    "EAA",
+    "Richtlinie (EU) 2019/882"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Richtlinie mit Barrierefreiheitsanforderungen an bestimmte Produkte und Dienstleistungen für Verbraucher:innen, etwa Computer, Selbstbedienungsterminals, Bankdienste und Onlinehandel. Die nationalen Vorschriften gelten seit 28. Juni 2025 mit Übergangsfristen; Kleinstunternehmen, die Dienstleistungen anbieten, sind ausgenommen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0882#art_2",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0882#art_4",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0882#art_31",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0882#art_32",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "gdpr",
+   "url": "https://uxatlas.org/begriff/gdpr/",
+   "termCode": "VII·2·12",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "GDPR",
+   "deutsch": "Datenschutz-Grundverordnung",
+   "alias": [
+    "DSGVO",
+    "Verordnung (EU) 2016/679"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten. Sie gibt Grundsätze wie Zweckbindung und Datenminimierung, Rechtsgrundlagen, Rechte der betroffenen Personen und Pflichten der Verantwortlichen vor.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_5",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_6",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "gdpr-art-25",
+   "url": "https://uxatlas.org/begriff/gdpr-art-25/",
+   "termCode": "VII·2·13",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "GDPR Art. 25",
+   "deutsch": "Art. 25 DSGVO",
+   "alias": [
+    "Artikel 25 DSGVO",
+    "Datenschutzfreundliche Voreinstellungen"
+   ],
+   "suchwoerter": [],
+   "definition": "Vorschrift, die Datenschutz schon in der Technikgestaltung und durch Voreinstellungen verlangt: Voreingestellt werden grundsätzlich nur die Daten verarbeitet, die für den jeweiligen Zweck nötig sind. Die Pflicht trifft die für die Verarbeitung Verantwortlichen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_25",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "gdpr-consent",
+   "url": "https://uxatlas.org/begriff/gdpr-consent/",
+   "termCode": "VII·2·14",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "GDPR Consent",
+   "deutsch": "Einwilligung nach DSGVO",
+   "alias": [
+    "Art. 7 DSGVO",
+    "Opt-in",
+    "Granular Consent",
+    "Cookie Consent"
+   ],
+   "suchwoerter": [],
+   "definition": "Eine Einwilligung muss freiwillig, für den bestimmten Fall, informiert und unmissverständlich durch eine Erklärung oder eindeutige Handlung erfolgen. Sie muss nachweisbar und jederzeit widerrufbar sein, und der Widerruf muss so einfach sein wie das Erteilen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_4",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_7",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "gdpr-data-subject-rights",
+   "url": "https://uxatlas.org/begriff/gdpr-data-subject-rights/",
+   "termCode": "VII·2·15",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "GDPR Data Subject Rights",
+   "deutsch": "Betroffenenrechte",
+   "alias": [
+    "Art. 15 bis 22 DSGVO",
+    "Recht auf Löschung",
+    "Auskunftsrecht",
+    "Datenübertragbarkeit"
+   ],
+   "suchwoerter": [],
+   "definition": "Rechte der Personen, deren Daten verarbeitet werden: Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie Schutz vor rein automatisierten Entscheidungen. Die meisten gelten nur unter Voraussetzungen und mit Ausnahmen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_15",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_16",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_17",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_18",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_20",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_21",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_22",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "legal-notice",
+   "url": "https://uxatlas.org/begriff/legal-notice/",
+   "termCode": "VII·2·57",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Impressum, Urheberrecht, Jugendschutz",
+   "umfang": "kurz",
+   "name": "Legal Notice",
+   "deutsch": "Impressum",
+   "alias": [
+    "Offenlegung",
+    "Anbieterkennzeichnung",
+    "§ 5 DDG",
+    "§ 5 ECG"
+   ],
+   "suchwoerter": [
+    "Betreiberangaben"
+   ],
+   "definition": "Pflichtangaben dazu, wer hinter einem Online-Angebot steht, etwa Name, Anschrift, Kontakt und Registerdaten, leicht und jederzeit auffindbar. In Österreich folgen sie vor allem aus E-Commerce- und Mediengesetz, in Deutschland aus dem Digitale-Dienste-Gesetz (dort für geschäftsmäßige Angebote).",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703&Paragraf=5",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719&Paragraf=24",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719&Paragraf=25",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/ddg/__5.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "order-button-rule",
+   "url": "https://uxatlas.org/begriff/order-button-rule/",
+   "termCode": "VII·2·27",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Order Button Rule",
+   "deutsch": "Buttonlösung",
+   "alias": [
+    "Zahlungspflichtig bestellen",
+    "Bestellbutton",
+    "§ 312j BGB",
+    "§ 8 FAGG"
+   ],
+   "suchwoerter": [],
+   "definition": "Kostet eine Online-Bestellung Geld, muss der Button gut lesbar nur mit „zahlungspflichtig bestellen“ oder ebenso eindeutig beschriftet sein. Sonst sind Verbraucher:innen an die Bestellung nicht gebunden (Österreich) bzw. kommt der Vertrag nicht zustande (Deutschland); für Verträge rein per E-Mail oder ähnlicher Einzelkommunikation gilt das nicht.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=8",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__312j.html",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_8",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "price-indication-rules",
+   "url": "https://uxatlas.org/begriff/price-indication-rules/",
+   "termCode": "VII·2·29",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Price Indication Rules",
+   "deutsch": "Preisangaben",
+   "alias": [
+    "PAngV",
+    "PrAG",
+    "Gesamtpreis",
+    "Streichpreise",
+    "30-Tage-Preis",
+    "Omnibus-Richtlinie Streichpreise"
+   ],
+   "suchwoerter": [],
+   "definition": "Gegenüber Verbraucher:innen sind Gesamtpreise einschließlich Steuern und Abgaben gut erkennbar anzugeben. Wird mit einer Preisermäßigung für Waren geworben, ist in der Regel auch der niedrigste Preis der letzten 30 Tage davor zu nennen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007216&Paragraf=9",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007216&Paragraf=9a",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/pangv_2022/__3.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/pangv_2022/__11.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "privacy-notice",
+   "url": "https://uxatlas.org/begriff/privacy-notice/",
+   "termCode": "VII·2·17",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Privacy Notice",
+   "deutsch": "Datenschutzerklärung",
+   "alias": [
+    "Datenschutzhinweis",
+    "Art. 13 DSGVO",
+    "Privacy Policy"
+   ],
+   "suchwoerter": [],
+   "definition": "Information darüber, wer welche personenbezogenen Daten zu welchem Zweck und auf welcher Rechtsgrundlage verarbeitet und welche Rechte man hat. Werden Daten direkt bei der Person erhoben, muss das zum Zeitpunkt der Erhebung mitgeteilt werden.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_13",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "strong-customer-authentication",
+   "url": "https://uxatlas.org/begriff/strong-customer-authentication/",
+   "termCode": "VII·2·31",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Strong Customer Authentication",
+   "deutsch": "Starke Kundenauthentifizierung",
+   "alias": [
+    "SCA",
+    "PSD2",
+    "3-D Secure",
+    "Zwei-Faktor bei Zahlungen"
+   ],
+   "suchwoerter": [],
+   "definition": "Bestätigung durch mindestens zwei unabhängige Elemente aus Wissen, Besitz und körperlichem Merkmal. Zahlungsdienstleister müssen sie unter anderem beim Online-Zugriff aufs Konto und bei elektronischen Zahlungen verlangen; es gibt Ausnahmen, etwa nach den technischen Standards.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32015L2366#art_4",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32015L2366#art_97",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "tkg-2021-165",
+   "url": "https://uxatlas.org/begriff/tkg-2021-165/",
+   "termCode": "VII·2·18",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "TKG 2021 § 165",
+   "deutsch": "§ 165 TKG 2021 (Österreich)",
+   "alias": [
+    "Cookie-Regel Österreich",
+    "§ 165 Abs. 3 TKG",
+    "Cookie-Banner Österreich"
+   ],
+   "suchwoerter": [],
+   "definition": "Österreichische Vorschrift, die eine aktiv erteilte, informierte Einwilligung verlangt, bevor Anbieter von Online-Diensten Daten der Nutzer:innen ermitteln, etwa mit Cookies. Ausgenommen ist, was für die Übertragung oder für den ausdrücklich gewünschten Dienst unbedingt nötig ist.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=165",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "unfair-commercial-practices-directive",
+   "url": "https://uxatlas.org/begriff/unfair-commercial-practices-directive/",
+   "termCode": "VII·2·36",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Werbung und faire Gestaltung",
+   "umfang": "kurz",
+   "name": "Unfair Commercial Practices Directive",
+   "deutsch": "Richtlinie über unlautere Geschäftspraktiken",
+   "alias": [
+    "UGP-Richtlinie",
+    "UCPD",
+    "Richtlinie 2005/29/EG"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Richtlinie, die unlautere, besonders irreführende und aggressive Geschäftspraktiken von Unternehmen gegenüber Verbraucher:innen verbietet. Ihre schwarze Liste nennt Praktiken, die immer unzulässig sind, etwa falsche Angaben zu knapper Verfügbarkeit.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32005L0029#art_5",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32005L0029#art_6",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32005L0029#art_8",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "uwg",
+   "url": "https://uxatlas.org/begriff/uwg/",
+   "termCode": "VII·2·37",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Werbung und faire Gestaltung",
+   "umfang": "kurz",
+   "name": "UWG",
+   "deutsch": "Gesetz gegen den unlauteren Wettbewerb",
+   "alias": [
+    "Lauterkeitsrecht",
+    "Irreführende Werbung"
+   ],
+   "suchwoerter": [],
+   "definition": "Gleichnamige Gesetze in Österreich und Deutschland gegen unlautere Geschäftspraktiken, etwa Irreführung oder aggressiven Druck. Für UX wichtig sind sie bei Werbung, Preis- und Verfügbarkeitsangaben, Bewertungen und manipulativer Gestaltung.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Paragraf=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Paragraf=1a",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Paragraf=2",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Anlage=1",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/uwg_2004/__1.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "web-accessibility-directive",
+   "url": "https://uxatlas.org/begriff/web-accessibility-directive/",
+   "termCode": "VII·2·53",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "kurz",
+   "name": "Web Accessibility Directive",
+   "deutsch": "Richtlinie über barrierefreie Websites öffentlicher Stellen",
+   "alias": [
+    "Richtlinie (EU) 2016/2102",
+    "WAD"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Richtlinie, nach der Websites und Apps öffentlicher Stellen wahrnehmbar, bedienbar, verständlich und robust sein müssen, samt Erklärung zur Barrierefreiheit und Meldemöglichkeit. Einzelne Stellen und Inhalte sind ausgenommen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016L2102#art_1",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016L2102#art_4",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016L2102#art_7",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "wzg",
+   "url": "https://uxatlas.org/begriff/wzg/",
+   "termCode": "VII·2·54",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Gesetze zur Barrierefreiheit",
+   "umfang": "kurz",
+   "name": "WZG",
+   "deutsch": "Web-Zugänglichkeits-Gesetz (Österreich)",
+   "alias": [],
+   "suchwoerter": [],
+   "definition": "Österreichisches Gesetz, nach dem Websites und Apps des Bundes und bestimmter vom Bund getragener Einrichtungen barrierefrei sein müssen, samt Erklärung zur Barrierefreiheit. Einzelne Inhalte und öffentlich-rechtliche Rundfunkangebote sind ausgenommen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010727&Paragraf=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010727&Paragraf=2",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010727&Paragraf=3",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010727&Paragraf=4",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "youth-protection-rules",
+   "url": "https://uxatlas.org/begriff/youth-protection-rules/",
+   "termCode": "VII·2·59",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Impressum, Urheberrecht, Jugendschutz",
+   "umfang": "kurz",
+   "name": "Youth Protection Rules",
+   "deutsch": "Jugendschutz im Netz",
+   "alias": [
+    "Kinderschutz",
+    "JMStV"
+   ],
+   "suchwoerter": [],
+   "definition": "Regeln, die Anbieter zum Schutz Minderjähriger verpflichten: In Deutschland müssen entwicklungsbeeinträchtigende Inhalte so angeboten werden, dass die betroffenen Altersstufen sie üblicherweise nicht wahrnehmen. EU-weit müssen für Minderjährige zugängliche Online-Plattformen, ausgenommen Kleinst- und Kleinunternehmen, für deren Privatsphäre und Sicherheit sorgen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "gesetze-bayern.de",
+     "adresse": "https://www.gesetze-bayern.de/Content/Document/JMStV-5",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_28",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_19",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "data-minimisation",
+   "url": "https://uxatlas.org/begriff/data-minimisation/",
+   "termCode": "VII·2·9",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Data Minimisation",
+   "deutsch": "Datenminimierung",
+   "alias": [
+    "Datensparsamkeit",
+    "Art. 5 DSGVO"
+   ],
+   "suchwoerter": [],
+   "definition": "Personenbezogene Daten müssen dem Zweck angemessen und auf das dafür notwendige Maß beschränkt sein. Für Oberflächen heißt das etwa: nur abfragen, was gebraucht wird.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_5",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "legitimate-interest",
+   "url": "https://uxatlas.org/begriff/legitimate-interest/",
+   "termCode": "VII·2·16",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Legitimate Interest",
+   "deutsch": "Berechtigtes Interesse",
+   "alias": [
+    "Art. 6 DSGVO",
+    "Interessenabwägung"
+   ],
+   "suchwoerter": [],
+   "definition": "Eine der Rechtsgrundlagen der DSGVO: Verarbeitung ist zulässig, wenn sie für berechtigte Interessen des Verantwortlichen oder Dritter nötig ist und die Interessen und Grundrechte der betroffenen Person nicht überwiegen. Behörden können sich bei ihren Aufgaben nicht darauf stützen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_6",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "withdrawal-right",
+   "url": "https://uxatlas.org/begriff/withdrawal-right/",
+   "termCode": "VII·2·30",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Right of Withdrawal",
+   "deutsch": "Widerrufs- und Rücktrittsrecht",
+   "alias": [
+    "Rücktrittsrecht",
+    "14 Tage Widerruf",
+    "Widerrufsrecht",
+    "§ 11 FAGG",
+    "§ 355 BGB"
+   ],
+   "suchwoerter": [
+    "Bestellung zurückgeben"
+   ],
+   "definition": "Recht von Verbraucher:innen, einen im Fernabsatz geschlossenen Vertrag in der Regel binnen 14 Tagen ohne Begründung zu lösen; für manche Waren und Leistungen gibt es Ausnahmen. Bei Verträgen über Online-Oberflächen muss es dafür auch eine Widerrufsfunktion geben (Österreich: Verträge ab 1. Oktober 2026).",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=11",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=13a",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=18",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__355.html",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__356a.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "pre-contract-information",
+   "url": "https://uxatlas.org/begriff/pre-contract-information/",
+   "termCode": "VII·2·28",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Pre-contract Information Duties",
+   "deutsch": "Vorvertragliche Informationspflichten",
+   "alias": [
+    "§ 312i BGB",
+    "§ 4 FAGG",
+    "Informationspflichten Online-Shop"
+   ],
+   "suchwoerter": [],
+   "definition": "Angaben, die Unternehmen Verbraucher:innen klar machen müssen, bevor diese an eine Fernabsatzbestellung gebunden sind, etwa wesentliche Eigenschaften, Anbieter, Gesamtpreis, Kosten und Rücktrittsrecht. Die wichtigsten sind bei Online-Bestellungen unmittelbar vor dem Bestellen hervorgehoben zu zeigen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=4",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=8",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_6",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_8",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__312j.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "gpsr-online",
+   "url": "https://uxatlas.org/begriff/gpsr-online/",
+   "termCode": "VII·2·24",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "General Product Safety Regulation",
+   "deutsch": "Produktsicherheitsverordnung",
+   "alias": [
+    "GPSR",
+    "Art. 19 GPSR",
+    "Verordnung (EU) 2023/988",
+    "Herstellerangaben Online-Shop"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung zur Sicherheit von Verbraucherprodukten. Werden Produkte online angeboten, muss das Angebot gut sichtbar Hersteller und Kontakt (bei Sitz außerhalb der EU auch die verantwortliche Person), Angaben zur Identifizierung samt Abbildung und vorgeschriebene Warn- und Sicherheitshinweise zeigen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R0988#art_19",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R0988#art_52",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "direct-marketing-consent",
+   "url": "https://uxatlas.org/begriff/direct-marketing-consent/",
+   "termCode": "VII·2·19",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Unsolicited Communications Rules",
+   "deutsch": "Einwilligung für Werbenachrichten",
+   "alias": [
+    "§ 7 UWG",
+    "§ 174 TKG",
+    "Double Opt-in Werbung",
+    "Newsletter Einwilligung"
+   ],
+   "suchwoerter": [],
+   "definition": "Werbung per E-Mail oder SMS braucht grundsätzlich die vorherige Einwilligung. Eine Ausnahme gilt unter engen Bedingungen bei Bestandskund:innen: für Werbung zu eigenen ähnlichen Angeboten, wenn man der Nutzung der Adresse bei der Erhebung und bei jeder Nachricht einfach widersprechen kann.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=174",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/uwg_2004/__7.html",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02002L0058-20091219",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "eidas-wallet",
+   "url": "https://uxatlas.org/begriff/eidas-wallet/",
+   "termCode": "VII·2·42",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "kurz",
+   "name": "eIDAS and EUDI Wallet",
+   "deutsch": "Europäische digitale Identität",
+   "alias": [
+    "eIDAS 2",
+    "EUDI-Wallet",
+    "Digitale Brieftasche"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Rahmen für elektronische Identifizierung und Vertrauensdienste. Die Änderung von 2024 verpflichtet jeden Mitgliedstaat, mindestens eine „Europäische Brieftasche für die Digitale Identität“ bereitzustellen, mit der man sich ausweisen und Nachweise vorlegen kann.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1183",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "cyber-resilience-act",
+   "url": "https://uxatlas.org/begriff/cyber-resilience-act/",
+   "termCode": "VII·2·38",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "kurz",
+   "name": "Cyber Resilience Act",
+   "deutsch": "Cyberresilienz-Verordnung",
+   "alias": [
+    "CRA",
+    "Verordnung (EU) 2024/2847"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung mit Cybersicherheitsanforderungen an Produkte mit digitalen Elementen, etwa sichere Voreinstellungen und Sicherheitsupdates. Sie gilt ab 11. Dezember 2027; Meldepflichten der Hersteller gelten seit 11. September 2026.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R2847#art_14",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R2847#art_71",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "dsg-austria",
+   "url": "https://uxatlas.org/begriff/dsg-austria/",
+   "termCode": "VII·2·7",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Austrian Data Protection Act",
+   "deutsch": "Datenschutzgesetz (Österreich)",
+   "alias": [
+    "DSG",
+    "Österreichisches Datenschutzgesetz"
+   ],
+   "suchwoerter": [],
+   "definition": "Österreichisches Gesetz, das die DSGVO ergänzt und das Grundrecht auf Datenschutz enthält. Für UX etwa wichtig: Bei Online-Diensten, die sich an Kinder richten, können diese ab 14 Jahren selbst einwilligen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597&Artikel=1&Paragraf=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597&Artikel=2&Paragraf=4",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "paid-extras-consent",
+   "url": "https://uxatlas.org/begriff/paid-extras-consent/",
+   "termCode": "VII·2·23",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Express Consent for Extra Payments",
+   "deutsch": "Zustimmung zu Zusatzzahlungen",
+   "alias": [
+    "§ 6c KSchG",
+    "Art. 22 Verbraucherrechte-Richtlinie",
+    "Vorausgewählte Zusatzkosten",
+    "Keine vorausgewählten Zusatzkosten"
+   ],
+   "suchwoerter": [],
+   "definition": "Für Zahlungen neben dem Entgelt für die Hauptleistung, etwa für Zusatzleistungen, braucht es die ausdrückliche Zustimmung der Verbraucher:innen. Eine Voreinstellung, die man abwählen müsste, ist keine solche Zustimmung; bereits Gezahltes ist zu erstatten.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002462&Paragraf=6c",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32011L0083#art_22",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bgb/__312a.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "review-ranking-transparency",
+   "url": "https://uxatlas.org/begriff/review-ranking-transparency/",
+   "termCode": "VII·2·35",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Werbung und faire Gestaltung",
+   "umfang": "kurz",
+   "name": "Review and Ranking Transparency",
+   "deutsch": "Transparenz bei Bewertungen und Rankings",
+   "alias": [
+    "§ 2 UWG",
+    "Echtheit von Bewertungen",
+    "Ranking-Parameter",
+    "Fake-Bewertungen"
+   ],
+   "suchwoerter": [],
+   "definition": "Zeigt ein Unternehmen Verbraucherbewertungen, gilt als wesentliche Information, ob und wie ihre Echtheit geprüft wird. Kann man nach Angeboten verschiedener Anbieter suchen, sind die Hauptparameter der Reihung und ihre Gewichtung offenzulegen; gefälschte Bewertungen und nicht gekennzeichnete bezahlte Platzierungen sind verboten.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Paragraf=2",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Anlage=1",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "legal-guarantee-label",
+   "url": "https://uxatlas.org/begriff/legal-guarantee-label/",
+   "termCode": "VII·2·26",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Legal Guarantee Notice and Label",
+   "deutsch": "Gewährleistungshinweis und Garantielabel",
+   "alias": [
+    "Gewährleistungslabel",
+    "Garantielabel",
+    "Harmonisierte Mitteilung",
+    "GARAN"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-einheitlich gestalteter Hinweis auf das gesetzliche Gewährleistungsrecht für Waren. Ein eigenes Label kommt dazu, wenn der Hersteller ohne Zusatzkosten eine Haltbarkeitsgarantie von mehr als zwei Jahren auf die ganze Ware gibt und das mitteilt. Die Regelung gilt seit 27. September 2026, im Onlinehandel wie im Geschäft.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32025R1960",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024L0825",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=4",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=8",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "media-disclosure-at",
+   "url": "https://uxatlas.org/begriff/media-disclosure-at/",
+   "termCode": "VII·2·58",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Impressum, Urheberrecht, Jugendschutz",
+   "umfang": "kurz",
+   "name": "Media Act Disclosure",
+   "deutsch": "Offenlegung nach Mediengesetz",
+   "alias": [
+    "Blattlinie",
+    "Offenlegungspflicht",
+    "§ 25 MedienG"
+   ],
+   "suchwoerter": [],
+   "definition": "In Österreich müssen Medieninhaber periodischer Medien, dazu zählen Websites, unter anderem Angaben zu Inhaber, Beteiligungen und grundlegender Richtung ständig leicht auffindbar veröffentlichen. Für Websites, die nur Privates oder den Medieninhaber selbst darstellen, ohne die öffentliche Meinungsbildung beeinflussen zu können, reichen wenige Angaben.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719&Paragraf=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719&Paragraf=25",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "image-recording-at",
+   "url": "https://uxatlas.org/begriff/image-recording-at/",
+   "termCode": "VII·2·56",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Impressum, Urheberrecht, Jugendschutz",
+   "umfang": "kurz",
+   "name": "Image Recording Rules",
+   "deutsch": "Bildaufnahme und Bildrechte",
+   "alias": [
+    "§ 12 DSG",
+    "Bildrechte",
+    "Recht am eigenen Bild",
+    "§ 78 UrhG"
+   ],
+   "suchwoerter": [],
+   "definition": "Österreichische Regeln für Aufnahmen von Menschen und Orten: Das Datenschutzgesetz nennt, wann Bildaufnahmen zu privaten Zwecken zulässig sind, etwa mit Einwilligung oder überwiegendem berechtigtem Interesse. Veröffentlicht werden dürfen Bildnisse nicht, wenn das berechtigte Interessen der Abgebildeten verletzt.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597&Artikel=2&Paragraf=12",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=78",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "ecommerce-law-at",
+   "url": "https://uxatlas.org/begriff/ecommerce-law-at/",
+   "termCode": "VII·2·22",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "E-Commerce Act Information Duties",
+   "deutsch": "Informationspflichten nach E-Commerce-Gesetz",
+   "alias": [
+    "ECG",
+    "E-Commerce-Gesetz"
+   ],
+   "suchwoerter": [],
+   "definition": "Österreichische Pflichten für Online-Dienste: Anbieterangaben leicht zugänglich halten, bei Preisen erkennbar machen, ob Steuern, Abgaben und Versand enthalten sind, vor Vertragsabschlüssen über die Schritte informieren und Eingabefehler vor dem Absenden erkennen und korrigieren lassen. Den Eingang der Bestellung muss der Anbieter elektronisch bestätigen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703&Paragraf=5",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703&Paragraf=9",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703&Paragraf=10",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "distance-selling-law-at",
+   "url": "https://uxatlas.org/begriff/distance-selling-law-at/",
+   "termCode": "VII·2·21",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Distance Selling Act (Austria)",
+   "deutsch": "Fern- und Auswärtsgeschäfte-Gesetz",
+   "alias": [
+    "FAGG",
+    "Fernabsatzgesetz Österreich"
+   ],
+   "suchwoerter": [],
+   "definition": "Österreichisches Gesetz für Verbraucherverträge, die im Fernabsatz oder außerhalb von Geschäftsräumen geschlossen werden: Informationspflichten, Bestellbutton, Rücktrittsrecht und seit 1. Oktober 2026 die Rücktrittsfunktion bei Online-Verträgen. Bestimmte Vertragsarten sind ausgenommen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=4",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=8",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=11",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008847&Paragraf=13a",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "automated-decision-making",
+   "url": "https://uxatlas.org/begriff/automated-decision-making/",
+   "termCode": "VII·2·8",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Automated Decision-Making",
+   "deutsch": "Automatisierte Entscheidungen im Einzelfall",
+   "alias": [
+    "Art. 22 DSGVO",
+    "Profiling-Entscheidung",
+    "Automated Decision"
+   ],
+   "suchwoerter": [],
+   "definition": "Betroffene haben das Recht, nicht einer ausschließlich automatisierten Entscheidung unterworfen zu werden, die rechtlich wirkt oder sie ähnlich erheblich beeinträchtigt. Ausnahmen gelten etwa für Verträge, gesetzliche Erlaubnis und ausdrückliche Einwilligung.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679#art_22",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "dsa-notice-and-action",
+   "url": "https://uxatlas.org/begriff/dsa-notice-and-action/",
+   "termCode": "VII·2·43",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Plattformen, digitale Märkte und Produkte",
+   "umfang": "kurz",
+   "name": "Notice and Action",
+   "deutsch": "Meldeverfahren und Beschwerde nach dem DSA",
+   "alias": [
+    "Art. 16 DSA",
+    "Inhalte melden",
+    "Begründung bei Sperre",
+    "Beschwerdemanagement"
+   ],
+   "suchwoerter": [],
+   "definition": "Meldeverfahren nach dem Digital Services Act: Hostingdienste müssen ein leicht zugängliches, benutzerfreundliches Verfahren für rechtswidrige Inhalte anbieten und Einschränkungen begründen. Online-Plattformen, ausgenommen Kleinst- und Kleinunternehmen, brauchen zusätzlich ein kostenloses internes Beschwerdesystem.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_16",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_17",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_20",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_19",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "geo-blocking-regulation",
+   "url": "https://uxatlas.org/begriff/geo-blocking-regulation/",
+   "termCode": "VII·2·25",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Online kaufen und kündigen",
+   "umfang": "kurz",
+   "name": "Geo-blocking Regulation",
+   "deutsch": "Geoblocking-Verordnung",
+   "alias": [
+    "Geoblocking",
+    "Verordnung (EU) 2018/302",
+    "Länderweiche"
+   ],
+   "suchwoerter": [],
+   "definition": "EU-Verordnung gegen ungerechtfertigtes Geoblocking: Kund:innen dürfen wegen Staatsangehörigkeit oder Wohnsitz nicht ohne ausdrückliche Zustimmung auf eine andere Version umgeleitet werden, und der Zugang darf deshalb nicht gesperrt werden. Ausgenommen ist, was Rechtsvorschriften verlangen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32018R0302#art_3",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "environmental-claims",
+   "url": "https://uxatlas.org/begriff/environmental-claims/",
+   "termCode": "VII·2·34",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Werbung und faire Gestaltung",
+   "umfang": "kurz",
+   "name": "Environmental Claims",
+   "deutsch": "Umweltaussagen und Nachhaltigkeitssiegel",
+   "alias": [
+    "Greenwashing",
+    "Green Claims",
+    "Klimaneutral-Werbung",
+    "EmpCo-Richtlinie"
+   ],
+   "suchwoerter": [],
+   "definition": "Werbeaussagen über Umweltvorteile, für die seit 27. September 2026 strengere Regeln gelten. In Österreich sind unter anderem allgemeine Umweltaussagen ohne nachgewiesene Leistung, Nachhaltigkeitssiegel, die weder auf einem Zertifizierungssystem beruhen noch von staatlichen Stellen festgesetzt wurden, und Klimaneutral-Aussagen allein auf Basis von Kompensation unzulässig. Grundlage ist eine EU-Richtlinie von 2024.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Anlage=1",
+     "ok": true
+    },
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002665&Paragraf=44",
+     "ok": true
+    },
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "advertising-labelling",
+   "url": "https://uxatlas.org/begriff/advertising-labelling/",
+   "termCode": "VII·2·32",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Werbung und faire Gestaltung",
+   "umfang": "kurz",
+   "name": "Advertising Disclosure",
+   "deutsch": "Werbekennzeichnung",
+   "alias": [
+    "Entgeltliche Einschaltung",
+    "Anzeige kennzeichnen",
+    "§ 26 MedienG",
+    "Sponsored Label"
+   ],
+   "suchwoerter": [],
+   "definition": "Bezahlte Inhalte müssen als Werbung erkennbar sein: In Österreich sind entgeltliche Veröffentlichungen in periodischen Medien, auch Websites, als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ zu kennzeichnen, außer Gestaltung oder Anordnung schließen Zweifel an der Bezahlung aus. Online-Plattformen, ausgenommen Kleinst- und Kleinunternehmen, müssen Werbung zudem nach dem DSA samt Auftraggeber kenntlich machen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "ris.bka.gv.at",
+     "adresse": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719&Paragraf=26",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_26",
+     "ok": true
+    },
+    {
+     "titel": "eur-lex.europa.eu",
+     "adresse": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2065#art_19",
+     "ok": true
+    }
+   ],
+   "pruefstand": "ungeprüft",
+   "annahmen": 0,
+   "stand": "27.12.2026",
+   "sprache": "de-AT",
+   "lizenz": "Alle Rechte an den eigenen Inhalten vorbehalten. Zitate, Wortlaut und Übersetzungen von Normen und Standards sowie Inhalte Dritter sind ausgenommen."
+  },
+  {
+   "id": "bdsg",
+   "url": "https://uxatlas.org/begriff/bdsg/",
+   "termCode": "VII·2·11",
+   "typ": "regelwerk",
+   "raum": "Regelwerk",
+   "gruppe": "Recht",
+   "untergruppe": "Datenschutz und Einwilligung",
+   "umfang": "kurz",
+   "name": "Federal Data Protection Act (Germany)",
+   "deutsch": "Bundesdatenschutzgesetz (Deutschland)",
+   "alias": [
+    "BDSG"
+   ],
+   "suchwoerter": [],
+   "definition": "Deutsches Datenschutzgesetz neben der DSGVO. Es gilt für öffentliche Stellen des Bundes, teils der Länder, und unter bestimmten Voraussetzungen für private Stellen.",
+   "abschnitte": [],
+   "plattform": {
+    "eintraege": [],
+    "web": false,
+    "app": false
+   },
+   "verweise": [],
+   "quellen": [
+    {
+     "titel": "gesetze-im-internet.de",
+     "adresse": "https://www.gesetze-im-internet.de/bdsg_2018/__1.html",
      "ok": true
     }
    ],
