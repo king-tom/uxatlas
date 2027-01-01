@@ -1,0 +1,106 @@
+:root {
+--pikto-voll: #3a5a9c; --pikto-ton: #7a8cbd; --pikto-blass: #c6cee2;
+--chart-1: #3a5a9c; --chart-2: #b5562b; --chart-3: #0b8a68;
+--chart-1-ton: #d3dcf0; --chart-2-ton: #f3d9cb; --chart-3-ton: #cfe6db;
+--chart-s1: #d9e2f4; --chart-s2: #bccbea; --chart-s3: #8fa8d8; --chart-s4: #4a69ad; --chart-s5: #24407f;
+--chart-in1: #171a22; --chart-in2: #171a22; --chart-in3: #171a22; --chart-in4: #ffffff; --chart-in5: #ffffff;
+--chart-auf: #ffffff; 
+--chart-z1: #c9cfdc; --chart-z2: #dde1ea; --chart-z3: #eef0f5;
+--chart-kante: #5b76b3; 
+--chart-gitter: #dfe2ea; --chart-achse: #7b8191; --chart-lab: #565c6b; --chart-ink: #171a22; --chart-grund: #ffffff;
+--chart-weg: #a9b2c6;
+--chart-punkt: #a6b5d2; 
+}
+html[data-theme="dark"], .dunkel {
+--pikto-voll: #8fabe8; --pikto-ton: #586fa6; --pikto-blass: #2f3b58;
+--chart-1: #7196e6; --chart-2: #d9814f; --chart-3: #22a68f;
+--chart-1-ton: #2b3a5f; --chart-2-ton: #573626; --chart-3-ton: #22483a;
+--chart-s1: #202b45; --chart-s2: #33466f; --chart-s3: #4c659c; --chart-s4: #86a2de; --chart-s5: #c9d8fb;
+--chart-in1: #ffffff; --chart-in2: #ffffff; --chart-in3: #ffffff; --chart-in4: #10141d; --chart-in5: #10141d;
+--chart-auf: #10141d;
+--chart-z1: #3a4359; --chart-z2: #2b3346; --chart-z3: #1f2636;
+--chart-kante: #6d86bf;
+--chart-gitter: #2a3245; --chart-achse: #7c869c; --chart-lab: #a4abbc; --chart-ink: #e9ecf3; --chart-grund: #121722;
+--chart-weg: #515d78;
+--chart-punkt: #3d507a;
+}
+.pk { display: block; width: 48px; height: 48px; }
+.pk .v { fill: var(--pikto-voll); }
+.pk .t { fill: var(--pikto-ton); }
+.pk .l { fill: var(--pikto-blass); }
+.pk .hohl { fill-rule: evenodd; }
+.pk .vl, .pk .tl, .pk .vs, .pk .ts, .pk .tn { fill: none; stroke: var(--pikto-voll); stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+.pk .tl, .pk .ts, .pk .tn { stroke: var(--pikto-ton); }
+.pk .vs, .pk .ts { stroke-width: 4; }
+.pk .tn { stroke-width: 3; }
+.cbild { container-type: inline-size; color: var(--chart-ink); }
+.cb-t { margin: 0; font: 700 var(--fs-lead)/1.3 var(--font-head); text-wrap: balance; }
+.cb-u { margin: 2px 0 var(--s-4); font-size: var(--fs-m); line-height: 1.4; color: var(--chart-lab); }
+.cb { display: none; overflow: visible; width: 100%; height: auto; margin: 0 auto; font-family: var(--font-body); }
+@container (max-width: 27.99rem) { .cb-s { display: block; max-width: 25rem; } .cb-t { font-size: var(--fs-text); } }
+@container (max-width: 14.49rem) { .cb-g { display: block; max-width: 11rem; } .cb-g ~ .cb-s { display: none; } }
+@container (min-width: 28rem) and (max-width: 46.99rem) { .cb-m { display: block; max-width: 42rem; } }
+@container (min-width: 47rem) { .cb-l { display: block; max-width: 60rem; margin: 0; } }
+@media (max-width: 480px) { .band .tafel:has(.cbild) { padding: var(--s-3) 10px; } }
+@supports not (container-type: inline-size) {
+.cb-s { display: block; max-width: 25rem; } .cb-t { font-size: var(--fs-text); }
+@media (max-width: 20em) { .cb-g { display: block; max-width: 11rem; } .cb-g ~ .cb-s { display: none; } }
+}
+.cb text { font-size: 14px; fill: var(--chart-ink); font-variant-numeric: tabular-nums; }
+.cb-s text, .cb-g text { font-size: 13px; }
+.cb .lab { fill: var(--chart-lab); }
+.cb .ink { fill: var(--chart-ink); }
+.cb .auf { fill: var(--chart-auf); }
+.cb .wert, .cb .fett { font-weight: 700; }
+.cb .dazu { font-weight: 400; fill: var(--chart-lab); }
+.cb .zart { font-weight: 400; }
+.cb .hof { paint-order: stroke; stroke: var(--chart-grund); stroke-width: 4px; stroke-linejoin: round; }
+.cb .wolke { font-family: var(--font-head); font-weight: 700; fill: var(--chart-1); } 
+.cb .gitter { stroke: var(--chart-gitter); stroke-width: 1; fill: none; }
+.cb .achse { stroke: var(--chart-achse); stroke-width: 1.5; fill: none; }
+.cb .bruecke { stroke: var(--chart-achse); stroke-width: 1.5; stroke-dasharray: 3 3; fill: none; }
+.cb .rahmen { fill: none; stroke: var(--chart-achse); stroke-width: 1.5; }
+.cb .c1 { fill: var(--chart-1); } .cb .c2 { fill: var(--chart-2); } .cb .c3 { fill: var(--chart-3); }
+.cb .hohl2 { fill: var(--chart-2-ton); stroke: var(--chart-2); stroke-width: 2; } 
+.cb .klasse { stroke: var(--chart-grund); stroke-width: 1; }
+.cb .flaeche { fill: var(--chart-1-ton); }
+.cb .form { fill: var(--chart-1); fill-opacity: .22; stroke: var(--chart-1); stroke-width: 3; stroke-linejoin: round; }
+.cb .s1 { fill: var(--chart-s1); } .cb .s2 { fill: var(--chart-s2); } .cb .s3 { fill: var(--chart-s3); } .cb .s4 { fill: var(--chart-s4); } .cb .s5 { fill: var(--chart-s5); }
+.cb .in1 { fill: var(--chart-in1); } .cb .in2 { fill: var(--chart-in2); } .cb .in3 { fill: var(--chart-in3); } .cb .in4 { fill: var(--chart-in4); } .cb .in5 { fill: var(--chart-in5); }
+.cb .fuge { stroke: var(--chart-kante); stroke-width: 1.5; stroke-linejoin: round; }
+.cb .k1 { fill: var(--chart-1-ton); stroke: var(--chart-1); } .cb .k2 { fill: var(--chart-2-ton); stroke: var(--chart-2); } .cb .k3 { fill: var(--chart-3-ton); stroke: var(--chart-3); }
+.cb .fuge2 { stroke-width: 1.5; }
+.cb .menge { stroke: none; fill-opacity: .75; } .cb .rand1, .cb .rand2 { fill: none; stroke: var(--chart-1); stroke-width: 2.5; } .cb .rand2 { stroke: var(--chart-2); } 
+.cb .kern { fill: var(--chart-grund); stroke: var(--chart-achse); stroke-width: 1.5; }
+.cb .weg { fill: var(--chart-weg); fill-opacity: .5; }
+.cb .weg-k { fill: var(--chart-2); fill-opacity: .75; }
+.cb .z1 { fill: var(--chart-z1); } .cb .z2 { fill: var(--chart-z2); } .cb .z3 { fill: var(--chart-z3); }
+.cb .zonengrenze { stroke: var(--chart-achse); stroke-width: 1.5; fill: none; }
+.cb .ziel { fill: var(--chart-ink); }
+.cb .kueste { fill: none; stroke: var(--chart-kante); stroke-width: 4; stroke-linejoin: round; }
+.cb .land { fill: var(--chart-s1); }
+.cb .grenze { stroke: var(--chart-grund); stroke-width: 1.5; stroke-linejoin: round; }
+.cb .l1, .cb .l2, .cb .l3 { fill: none; stroke: var(--chart-1); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.cb .l2 { stroke: var(--chart-2); stroke-dasharray: 7 5; }
+.cb .l3 { stroke: var(--chart-2); stroke-width: 4; } 
+.cb .spark { fill: none; stroke: var(--chart-1); stroke-width: 1.75; stroke-linejoin: round; stroke-linecap: round; }
+.cb .p1 { fill: var(--chart-1); } .cb .p2 { fill: var(--chart-2); }
+.cb .ringum { stroke: var(--chart-ink); stroke-width: 2.5; }
+.cb .ringp { fill: var(--chart-grund); stroke: var(--chart-achse); stroke-width: 2.5; }
+.cb .steg { stroke: var(--chart-achse); stroke-width: 3; fill: none; }
+.cb .kontakt { stroke: var(--chart-achse); stroke-width: 2; fill: none; } .cb .k-eva { stroke: var(--chart-2); stroke-width: 3; }
+.cb .antenne { stroke: var(--chart-1); stroke-width: 2; fill: none; }
+.cb .median { stroke: var(--chart-ink); stroke-width: 4; fill: none; }
+.cb .punkt { fill: color-mix(in srgb, var(--chart-1) 45%, var(--chart-grund)); stroke: var(--chart-1); stroke-width: 1.5; }
+@supports not (color: color-mix(in srgb, red, blue)) { .cb .punkt { fill: var(--chart-punkt); } } 
+.row-p { grid-column: 1; grid-row: 2; display: block; padding-top: 4px; }
+.row-p .pk { margin-left: -4px; } 
+@media (max-width: 600px) {
+.row-2.hat-pikto { grid-template-columns: 44px minmax(0, 1fr) auto; column-gap: var(--s-3); align-items: start; }
+.row-2.hat-pikto > .row-nr { padding-top: 3px; }
+.row-2.hat-pikto > .row-p { grid-column: 1; grid-row: 1 / span 2; padding: 0; }
+.row-2.hat-pikto .pk { width: 44px; height: 44px; }
+.row-2.hat-pikto > .row-n { grid-column: 2; }
+.row-2.hat-pikto > .row-nr { grid-column: 3; }
+.row-2.hat-pikto > .row-de { grid-column: 2 / -1; grid-row: 2; }
+}
